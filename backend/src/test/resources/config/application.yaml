@@ -1,0 +1,3 @@
+# Tests starten mit leerer Datenbank (überschreibt classpath:/application.yaml)
+modulhandbuch:
+  demodaten: false

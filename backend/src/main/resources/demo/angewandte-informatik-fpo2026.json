@@ -1,0 +1,2771 @@
+{
+  "quelle": "Modulhandbuch Bachelor-Verbund-Studiengang Angewandte Informatik, FPO März 2026, Version Wintersemester 2026/2027, Stand 02.09.2026 (docs/VAI_BSc_MHB_FPO26_WS_2026-27_finale_Version.pdf)",
+  "studiengang": {
+    "name": "Angewandte Informatik",
+    "abschluss": "Bachelor of Science",
+    "gesamtCredits": 180
+  },
+  "handbuch": {
+    "version": "WS 2026/27",
+    "pruefungsordnung": "FPO März 2026",
+    "gueltigAb": "2026-09-02",
+    "anzahlSemester": 9,
+    "maxModuleProSemester": 6
+  },
+  "dozenten": [
+    {
+      "schluessel": "ruebsam",
+      "titel": "Prof. Dr.",
+      "vorname": "Michael",
+      "nachname": "Rübsam"
+    },
+    {
+      "schluessel": "dorka",
+      "titel": "Prof. Dr.-Ing.",
+      "vorname": "Thomas",
+      "nachname": "Dorka"
+    },
+    {
+      "schluessel": "schoeneberg",
+      "titel": "Prof. Dr.",
+      "vorname": "Rainald",
+      "nachname": "Schöneberg"
+    },
+    {
+      "schluessel": "esser",
+      "titel": "Prof. Dr.",
+      "vorname": "Hans-Georg",
+      "nachname": "Eßer"
+    },
+    {
+      "schluessel": "klug",
+      "titel": "Prof. Dr.",
+      "vorname": "Uwe",
+      "nachname": "Klug"
+    },
+    {
+      "schluessel": "arinir",
+      "titel": "Prof. Dr.",
+      "vorname": "Doga",
+      "nachname": "Arinir"
+    },
+    {
+      "schluessel": "gogolin",
+      "titel": "Dipl.-Inf.",
+      "vorname": "Uwe",
+      "nachname": "Gogolin"
+    },
+    {
+      "schluessel": "gawron",
+      "titel": "Prof. Dr.",
+      "vorname": "Christian",
+      "nachname": "Gawron"
+    },
+    {
+      "schluessel": "kuzmic",
+      "titel": "Dr., M.Sc.",
+      "vorname": "Jurij",
+      "nachname": "Kuzmic"
+    },
+    {
+      "schluessel": "giefers",
+      "titel": "Prof. Dr.",
+      "vorname": "Heiner",
+      "nachname": "Giefers"
+    },
+    {
+      "schluessel": "steins",
+      "titel": "Prof. Dr.",
+      "vorname": "Andreas",
+      "nachname": "Steins"
+    },
+    {
+      "schluessel": "goebel",
+      "titel": "RA Prof.",
+      "vorname": "Andreas",
+      "nachname": "Göbel"
+    },
+    {
+      "schluessel": "schoenenberg",
+      "titel": "Dipl.-Ing., MM",
+      "vorname": "Elke",
+      "nachname": "Schönenberg"
+    }
+  ],
+  "literatur": [
+    {
+      "schluessel": "papula1",
+      "autoren": "Papula, L.",
+      "titel": "Mathematik für Ingenieure und Naturwissenschaftler: Band 1: Ein Lehr- und Arbeitsbuch für das Grundstudium",
+      "jahr": 2024,
+      "auflage": "16., überarb. u. erw. Auflage",
+      "verlag": "Springer Fachmedien Wiesbaden"
+    },
+    {
+      "schluessel": "papulaformel",
+      "autoren": "Papula, L.",
+      "titel": "Mathematische Formelsammlung für Ingenieure und Naturwissenschaftler",
+      "jahr": 2024,
+      "auflage": "13., überarb. u. erw. Aufl.",
+      "verlag": "Springer Fachmedien Wiesbaden"
+    },
+    {
+      "schluessel": "papulaanw",
+      "autoren": "Papula, L.",
+      "titel": "Mathematik für Ingenieure und Naturwissenschaftler Anwendungsbeispiele: 222 Aufgabenstellungen mit ausführlichen Lösungen",
+      "jahr": 2019,
+      "auflage": "8., überarb. Aufl.",
+      "verlag": "Springer Fachmedien Wiesbaden"
+    },
+    {
+      "schluessel": "rosen",
+      "autoren": "Kenneth H. Rosen",
+      "titel": "Discrete Mathematics and Its Applications",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "McGraw-Hill"
+    },
+    {
+      "schluessel": "pattersonhennessy",
+      "autoren": "David A. Patterson, John L. Hennessy",
+      "titel": "Computer Organization and Design",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Morgan Kaufmann Publishers"
+    },
+    {
+      "schluessel": "cormen",
+      "autoren": "Cormen, Leiserson, Rivest, Stein",
+      "titel": "Algorithmen – Eine Einführung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Oldenbourg Verlag, München"
+    },
+    {
+      "schluessel": "ernst",
+      "autoren": "Ernst",
+      "titel": "Grundkurs Informatik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Vieweg+Teubner Verlag, Wiesbaden"
+    },
+    {
+      "schluessel": "herold",
+      "autoren": "Herold, Lurz, Wohlrab",
+      "titel": "Grundlagen der Informatik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Pearson Deutschland, München"
+    },
+    {
+      "schluessel": "gumm",
+      "autoren": "Gumm, Sommer",
+      "titel": "Einführung in die Informatik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Oldenbourg Verlag, München"
+    },
+    {
+      "schluessel": "abts",
+      "autoren": "D. Abts",
+      "titel": "Grundkurs JAVA",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Gabler"
+    },
+    {
+      "schluessel": "ullenboom",
+      "autoren": "C. Ullenboom",
+      "titel": "Java ist auch eine Insel",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Rheinwerk Computing"
+    },
+    {
+      "schluessel": "hennessypatterson",
+      "autoren": "Hennessy, John L., Patterson, David A.",
+      "titel": "Computer Architecture: A Quantitative Approach",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Morgan Kaufmann Publishers"
+    },
+    {
+      "schluessel": "boettcher",
+      "autoren": "Böttcher, Axel",
+      "titel": "Rechneraufbau und Rechnerarchitektur",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Springer examen.press"
+    },
+    {
+      "schluessel": "elmasri",
+      "autoren": "R. Elmasri, S. B. Navathe",
+      "titel": "Grundlagen von Datenbanksystemen",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Addison-Wesley"
+    },
+    {
+      "schluessel": "heuer",
+      "autoren": "Heuer, G. Saake",
+      "titel": "Datenbanken: Konzepte und Sprachen",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Internat. Thomson Publ."
+    },
+    {
+      "schluessel": "klettke",
+      "autoren": "M. Klettke, H. Meyer",
+      "titel": "XML & Datenbanken",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "dpunkt.verlag"
+    },
+    {
+      "schluessel": "klug",
+      "autoren": "U. Klug",
+      "titel": "Datenbankanwendungen entwerfen & programmieren",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "lausen",
+      "autoren": "G. Lausen",
+      "titel": "Datenbanken",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Spektrum Akademischer Verlag"
+    },
+    {
+      "schluessel": "saake",
+      "autoren": "G. Saake, K.-U. Sattler",
+      "titel": "Datenbanken & Java",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "dpunkt.Verlag"
+    },
+    {
+      "schluessel": "kappes",
+      "autoren": "Kappes, Martin",
+      "titel": "Netzwerk- und Datensicherheit",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Teubner Verlag"
+    },
+    {
+      "schluessel": "badach",
+      "autoren": "Badach, Anatol; Hoffman, Erwin",
+      "titel": "Technik der IP-Netze",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Hanser"
+    },
+    {
+      "schluessel": "washburn",
+      "autoren": "Washburn, Kevin; Evans, Jim",
+      "titel": "TCP/IP",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Addison-Wesley"
+    },
+    {
+      "schluessel": "barth",
+      "autoren": "Barth, Wolfgang",
+      "titel": "Das Firewall Buch",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "SuSE Press"
+    },
+    {
+      "schluessel": "balzert1",
+      "autoren": "Balzert, Helmut",
+      "titel": "Lehrbuch der Software-Technik, Entwurf, Implementierung, Installation und Betrieb",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Spektrum Akademischer Verlag"
+    },
+    {
+      "schluessel": "balzert2",
+      "autoren": "Balzert, Helmut",
+      "titel": "Lehrbuch des Software-Technik, Basiskonzepte und Requirements Engineering",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Spektrum-Verlag"
+    },
+    {
+      "schluessel": "hbalzert",
+      "autoren": "Heide Balzert",
+      "titel": "Lehrbuch der Objektmodellierung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Spektrum Verlag"
+    },
+    {
+      "schluessel": "goll1",
+      "autoren": "Joachim Goll",
+      "titel": "Methoden und Architekturen der Softwaretechnik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Vieweg + Teubner"
+    },
+    {
+      "schluessel": "goll2",
+      "autoren": "Joachim Goll",
+      "titel": "Architektur- und Entwurfsmuster der Softwaretechnik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Springer Vieweg"
+    },
+    {
+      "schluessel": "summerville",
+      "autoren": "Ian Summerville",
+      "titel": "Softwareengineering",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Pearson Studium"
+    },
+    {
+      "schluessel": "rupp",
+      "autoren": "Chris Rupp",
+      "titel": "Requirements Engineering",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Hanser Fachbuch"
+    },
+    {
+      "schluessel": "duckett",
+      "autoren": "Duckett, John",
+      "titel": "HTML & CSS: Erfolgreich Websites gestalten und programmieren",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Weinheim"
+    },
+    {
+      "schluessel": "selfhtml",
+      "autoren": "SELFHTML-Redaktion",
+      "titel": "SELFHTML - HTML-Dateien selbst erstellen, http://de.selfhtml.org",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "tanenbaum",
+      "autoren": "Tanenbaum, Bos",
+      "titel": "Moderne Betriebsysteme",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Pearson Studium"
+    },
+    {
+      "schluessel": "ehses",
+      "autoren": "Ehses et al.",
+      "titel": "Systemprogrammierung in UNIX/Linux - Grundlegende Betriebssystemkonzepte und praxisorientierte Anwendungen",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Vieweg+Teubner Verlag"
+    },
+    {
+      "schluessel": "stallings",
+      "autoren": "Stallings",
+      "titel": "Operating Systems: Internals and Design Principles",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Prentice Hall"
+    },
+    {
+      "schluessel": "silberschatz",
+      "autoren": "Silberschatz, Galvin, Gagne",
+      "titel": "Operating System Concepts",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Wiley"
+    },
+    {
+      "schluessel": "ulix",
+      "autoren": "Eßer, Hans-Georg und Freiling, Felix",
+      "titel": "The Design and Implementation of the Ulix Operating System",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "gamma",
+      "autoren": "E. Gamma, R. Helm, R. Johnson, J. Vlissides",
+      "titel": "Design Patterns – Elements of Reusable Object-Oriented Software",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Addison-Wesley, Reading MA u. a."
+    },
+    {
+      "schluessel": "koch",
+      "autoren": "Koch",
+      "titel": "Einführung in die Mathematik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Springer Verlag"
+    },
+    {
+      "schluessel": "springer",
+      "autoren": "Springer, Sebastian",
+      "titel": "Node.js: das Praxisbuch",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Bonn"
+    },
+    {
+      "schluessel": "bojinov",
+      "autoren": "Bojinov, Valentin",
+      "titel": "RESTful web API design with Node.js",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Birmingham"
+    },
+    {
+      "schluessel": "pmbok",
+      "autoren": "Project Management Institute",
+      "titel": "The Standard for Project Management and PMBOK Guide",
+      "jahr": 2021,
+      "auflage": "7th Edition",
+      "verlag": null
+    },
+    {
+      "schluessel": "kuster",
+      "autoren": "Kuster et al.",
+      "titel": "Handbuch Projektmanagement. Agil – klassisch – hybrid",
+      "jahr": 2022,
+      "auflage": null,
+      "verlag": "Springer Gabler"
+    },
+    {
+      "schluessel": "oregan",
+      "autoren": "O’Regan",
+      "titel": "Guide to Software Project Management",
+      "jahr": 2025,
+      "auflage": null,
+      "verlag": "Springer"
+    },
+    {
+      "schluessel": "alam",
+      "autoren": "Alam & Gühl",
+      "titel": "Projektmanagement für die Praxis",
+      "jahr": 2020,
+      "auflage": null,
+      "verlag": "Springer Vieweg"
+    },
+    {
+      "schluessel": "jakoby",
+      "autoren": "Jakoby",
+      "titel": "Intensivtraining Projektmanagement",
+      "jahr": 2021,
+      "auflage": null,
+      "verlag": "Springer Vieweg"
+    },
+    {
+      "schluessel": "preussig",
+      "autoren": "Preußig",
+      "titel": "Agiles Projektmanagement",
+      "jahr": 2024,
+      "auflage": null,
+      "verlag": "Haufe"
+    },
+    {
+      "schluessel": "tiemeyer",
+      "autoren": "Tiemeyer (Hg.)",
+      "titel": "Handbuch IT-Management",
+      "jahr": 2020,
+      "auflage": null,
+      "verlag": "Hanser"
+    },
+    {
+      "schluessel": "epping",
+      "autoren": "Epping",
+      "titel": "Kanban für die Softwareentwicklung",
+      "jahr": 2011,
+      "auflage": null,
+      "verlag": "Springer"
+    },
+    {
+      "schluessel": "meredith",
+      "autoren": "Meredith et al.",
+      "titel": "Project management. A strategic managerial approach",
+      "jahr": 2018,
+      "auflage": "Tenth edition",
+      "verlag": "Wiley, Hoboken, NJ"
+    },
+    {
+      "schluessel": "demarco",
+      "autoren": "DeMarco, Lister",
+      "titel": "Peopleware. Productive projects and teams",
+      "jahr": 1999,
+      "auflage": "2nd ed.",
+      "verlag": "Dorset House Pub., New York NY"
+    },
+    {
+      "schluessel": "vossen",
+      "autoren": "G. Vossen, K.-U. Witt",
+      "titel": "Grundkurs Theoretische Informatik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Springer Vieweg"
+    },
+    {
+      "schluessel": "socher",
+      "autoren": "R. Socher",
+      "titel": "Theoretische Grundlagen der Informatik",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Carl Hanser Verlag"
+    },
+    {
+      "schluessel": "arinir",
+      "autoren": "Arinir, D.",
+      "titel": "Mobile Computing",
+      "jahr": 2023,
+      "auflage": null,
+      "verlag": "Springer Vieweg"
+    },
+    {
+      "schluessel": "kofler",
+      "autoren": "Kofler, Michael",
+      "titel": "Linux – das umfassende Handbuch",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Rheinwerk Computing"
+    },
+    {
+      "schluessel": "esserdoelle",
+      "autoren": "Eßer, Hans-Georg und Dölle, Mirko",
+      "titel": "Linux-Grundlagenbuch",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Data Becker"
+    },
+    {
+      "schluessel": "geron",
+      "autoren": "Aurélien Géron",
+      "titel": "Praxiseinstieg Machine Learning mit Scikit-Learn und TensorFlow",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "O’Reilly"
+    },
+    {
+      "schluessel": "raschka",
+      "autoren": "Sebastian Raschka, Vahid Mirjalili",
+      "titel": "Machine Learning mit Python und Scikit-Learn und TensorFlow",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "mitp"
+    },
+    {
+      "schluessel": "frochte",
+      "autoren": "Jörg Frochte",
+      "titel": "Maschinelles Lernen: Grundlagen und Algorithmen in Python",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Hansa"
+    },
+    {
+      "schluessel": "rashid",
+      "autoren": "Tariq Rashid",
+      "titel": "Neuronale Netze selbst programmieren: Ein verständlicher Einstieg mit Python",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "O’Reilly"
+    },
+    {
+      "schluessel": "hoffmann",
+      "autoren": "Hoffmann, Dirk W.",
+      "titel": "Software-Qualität",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Springer Vieweg (eXamen.press), Berlin, Heidelberg"
+    },
+    {
+      "schluessel": "spillner",
+      "autoren": "Spillner, Andreas; Linz, Tilo",
+      "titel": "Basiswissen Softwaretest. Aus- und Weiterbildung zum Certified Tester: Foundation Level nach ISTQB®-Standard",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "dpunkt.verlag, Heidelberg"
+    },
+    {
+      "schluessel": "linz",
+      "autoren": "Linz, Tilo",
+      "titel": "Testen in agilen Projekten. Methoden und Techniken für Softwarequalität in der agilen Welt – Aus- und Weiterbildung zum ISTQB® Certified Tester: Agile Tester, Agile Technical Tester, Agile Test Leadership at Scale",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "dpunkt.verlag, Heidelberg"
+    },
+    {
+      "schluessel": "martin",
+      "autoren": "Martin, Robert C.",
+      "titel": "Clean Code. Refactoring, Patterns, Testen und Techniken für sauberen Code",
+      "jahr": null,
+      "auflage": "Deutsche Ausgabe",
+      "verlag": "MITP (mitp Professional), Frechen, Hamburg"
+    },
+    {
+      "schluessel": "balzertwiss",
+      "autoren": "Balzert, Helmut et al.",
+      "titel": "Wissenschaftliches Arbeiten: Ethik, Inhalt & Form wiss. Arbeiten, Handwerkszeug, Quellen, Projektmanagement, Präsentation",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Springer Nature"
+    },
+    {
+      "schluessel": "zacker",
+      "autoren": "Craig Zacker",
+      "titel": "Installing and Configuring Windows Server 2012 R2 Exam 70-410, Microsoft Official Academic Course",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Wiley"
+    },
+    {
+      "schluessel": "jpatterson",
+      "autoren": "Patterson, Josh",
+      "titel": "Deep learning: a practitioner's approach",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "O’Reilly"
+    },
+    {
+      "schluessel": "chollet",
+      "autoren": "Chollet, Francois",
+      "titel": "Deep Learning with Python",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "wartala",
+      "autoren": "Wartala, Ramon",
+      "titel": "Praxiseinstieg Deep Learning: mit Python, Caffe, TensorFlow und Spark eigene Deep-Learning-Anwendungen erstellen",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "O’Reilly"
+    },
+    {
+      "schluessel": "nischwitz",
+      "autoren": "Nischwitz, Fischer, Haberäcker, Socher",
+      "titel": "Computergrafik und Bildverarbeitung – Band 1",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Vieweg+Teubner Verlag, Wiesbaden"
+    },
+    {
+      "schluessel": "zeppenfeld",
+      "autoren": "Zeppenfeld",
+      "titel": "Lehrbuch der Grafikprogrammierung – Grundlagen, Programmierung, Anwendung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Spektrum Verlag, Heidelberg, Berlin"
+    },
+    {
+      "schluessel": "virag",
+      "autoren": "Virag",
+      "titel": "Grundlagen der 3D-Programmierung – Mathematik und Praxis mit OpenGL",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Open Source Press, München"
+    },
+    {
+      "schluessel": "smith",
+      "autoren": "Jim Smith und Ravi Nair",
+      "titel": "Virtual Machines: Versatile Platforms for Systems and Processes",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Morgan Kaufmann Publishers"
+    },
+    {
+      "schluessel": "bugnion",
+      "autoren": "Edouard Bugnion, Jason Nieh und Dan Tsafrir",
+      "titel": "Hardware and Software Support for Virtualization",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Morgan & Claypool Publishers"
+    },
+    {
+      "schluessel": "goepel",
+      "autoren": "Ralph Göpel",
+      "titel": "Praxishandbuch VMware vSphere 6.7",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "O’Reilly"
+    },
+    {
+      "schluessel": "vmware1",
+      "autoren": "VMware, Inc.",
+      "titel": "vCenter Server und Hostverwaltung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "vmware2",
+      "autoren": "VMware, Inc.",
+      "titel": "vSphere Networking",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "vmware3",
+      "autoren": "VMware, Inc.",
+      "titel": "Handbuch zur Verfügbarkeit in vSphere",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "oeggl",
+      "autoren": "Bernd Öggl, Michael Kofler",
+      "titel": "Docker – Das Praxisbuch für Entwickler und DevOps-Teams",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Rheinwerk"
+    },
+    {
+      "schluessel": "kurdi",
+      "autoren": "Kurdi, Mohamed",
+      "titel": "Natural language processing and computational linguistics",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Wiley"
+    },
+    {
+      "schluessel": "goldberg",
+      "autoren": "Goldberg, Yoa",
+      "titel": "Neural Network Methods in Natural Language Processing",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Morgan & Claypool"
+    },
+    {
+      "schluessel": "bengfort",
+      "autoren": "Bengfort, Benjamin",
+      "titel": "Applied Text Analysis with Python",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "O’Reilly"
+    },
+    {
+      "schluessel": "jung",
+      "autoren": "Jung, H.",
+      "titel": "Allgemeine Betriebswirtschaftslehre",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "München/Wien"
+    },
+    {
+      "schluessel": "schierenbeck",
+      "autoren": "Schierenbeck, H.",
+      "titel": "Grundzüge der Betriebswirtschaftslehre",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "München/Wien"
+    },
+    {
+      "schluessel": "thommen",
+      "autoren": "Thommen, J.-P./Achleitner, A.-K.",
+      "titel": "Allgemeine Betriebswirtschaftslehre. Umfassende Einführung aus managementorientierter Sicht",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Wiesbaden"
+    },
+    {
+      "schluessel": "woehe",
+      "autoren": "Wöhe, G.",
+      "titel": "Einführung in die Allgemeine Betriebswirtschaftslehre",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "München"
+    },
+    {
+      "schluessel": "haberstock1",
+      "autoren": "Haberstock, L.",
+      "titel": "Kostenrechnung I",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Berlin"
+    },
+    {
+      "schluessel": "haberstock2",
+      "autoren": "Haberstock, L.",
+      "titel": "Kostenrechnung II",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Berlin"
+    },
+    {
+      "schluessel": "kloock",
+      "autoren": "Kloock, J./Sieben, G./Schildbach, Th.",
+      "titel": "Kosten- und Leistungsrechnung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Düsseldorf"
+    },
+    {
+      "schluessel": "schweitzer",
+      "autoren": "Schweitzer, M./Hettich, O./Küpper, H.-U.",
+      "titel": "Systeme der Kosten- und Leistungsrechnung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "München"
+    },
+    {
+      "schluessel": "kilger",
+      "autoren": "Kilger, W.",
+      "titel": "Flexible Plankostenrechnung und Deckungsbeitragsrechnung",
+      "jahr": null,
+      "auflage": null,
+      "verlag": "Wiesbaden"
+    },
+    {
+      "schluessel": "baka",
+      "autoren": "Baka, Benjamin",
+      "titel": "Python Data Structures and Algorithms",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    },
+    {
+      "schluessel": "esparza",
+      "autoren": "David Esparza Alba",
+      "titel": "Algorithms: For Competitive Programming",
+      "jahr": null,
+      "auflage": null,
+      "verlag": null
+    }
+  ],
+  "module": [
+    {
+      "kennnummer": null,
+      "titel": "Mathematik für Informatiker 1",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Nach erfolgreichem Abschluss des Moduls sind die Studierenden in der Lage,\n• mathematische Problemstellungen systematisch zu analysieren und geeignete Lösungsverfahren auszuwählen,\n• algebraische, geometrische und funktionale Zusammenhänge zu verstehen und anzuwenden,\n• Gleichungen und Ungleichungen sicher zu lösen,\n• Funktionen hinsichtlich ihrer Eigenschaften zu analysieren und graphisch zu interpretieren,\n• Grenzwerte und Stetigkeit zu beurteilen,\n• Differentialrechnung zur Untersuchung und Optimierung von Funktionen anzuwenden,\n• mathematische Methoden auf ingenieur- und naturwissenschaftliche Fragestellungen zu übertragen. Darüber hinaus erwerben die Studierenden die mathematischen Grundlagen für weiterführende Module, insbesondere Mathematik 2 sowie technisch-naturwissenschaftliche Lehrveranstaltungen.",
+      "inhalte": "• Grundlagen der Mengenlehre und Zahlbereiche (reelle und komplexe Zahlen)\n• Algebraische Grundlagen: Gleichungen, Ungleichungen und binomischer Lehrsatz\n• Funktionen und ihre Eigenschaften\n• Darstellungsformen und Transformationen\n• Grenzwerte und Stetigkeit\n• Polynom-, gebrochenrationale, Potenz-, Wurzel-, trigonometrische, Arkus-, Exponential-, Logarithmus- und Hyperbelfunktionen\n• Differentialrechnung\n• Differenzierbarkeit und Ableitungsregeln\n• Anwendungen der Differentialrechnung, insbesondere Monotonie, Extremwertaufgaben, charakteristische Kurvenpunkte und Kurvendiskussion",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen",
+      "formaleVoraussetzungen": "keine",
+      "inhaltlicheVoraussetzungen": "Empfohlen werden mathematische Kenntnisse auf dem Niveau der allgemeinen Hochschulreife oder Fachhochschulreife.",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Übung",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": "ruebsam",
+      "lehrende": [
+        "ruebsam"
+      ],
+      "literatur": [
+        "papula1",
+        "papulaformel",
+        "papulaanw"
+      ],
+      "platzierung": {
+        "semester": 1,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Grundlagen der Programmierung",
+      "credits": 10,
+      "workload": 250,
+      "kontaktzeit": 36,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden beherrschen die mathematisch-physikalischen und die informations-technologischen Grundlagen der Programmierung von Computern der Von-Neumann-Architektur, insbesondere die abstrakte Funktionsweise derartiger Computer sowie die für die effektive Nutzung erforderlichen Digitalisierungen und Binärkodierungen von Kommunikationsinhalten (Zahlen, Texte, Bilder, Sprache, Musik, Videos). Sie verstehen die interdisziplinäre Verankerung der Programmierung von Computern der Von-Neumann-Architektur, können Strukturen und Regeln in Problemstellungen erkennen und resultierende Problemlösungen algorithmisch formulieren. Sie haben einen Überblick über die verschiedenen Möglichkeiten der Überführung algorithmischer Formulierungen in Programme für Computer der Von-Neumann-Architektur und verstehen den praktischen Wert von präzisen algorithmischen Formulierungen. Insbesondere können Sie derartige Programme im Hinblick auf Effektivität und Effizienz beurteilen.",
+      "inhalte": "Im Tutorium werden nachfolgende Themengebiete des Lehrbriefs vertieft:\n• Einführung in die Begriffswelt der Programmierung\n• Architektonische und linguistische Grundlagen der Programmierung\n• Prinzipien und Gewerke der Von-Neumann-Architektur\n• Programme für Computer der Von-Neumann-Architektur\n• Programmerstellung für Computer der Von-Neumann-Architektur (Pseudocode, Flussdiagramme, Programmiersprachen)\n• Mathematische Grundlagen der Programmierung\n• Mengen und Relationen\n• Aussagenlogik\n• Zahlentheorie (Darstellungen von Zahlen, Primzahlen, Zufallszahlen)\n• Kombinatorik (Abzähltechniken, Häufigkeiten, Wahrscheinlichkeiten)\n• Physikalische Grundlagen der Programmierung\n• Eigenschaften akustischer und elektromagnetischer Wellen\n• Diskretisierung und Quantisierung von Wellen\n• Pulse Code Modulation (PCM, ADPCM)\n• Anthropologische Grundlagen der Programmierung\n• Menschliche Empfindung\n• Menschliche Wahrnehmung\n• Informations-technologische Grundlagen der Programmierung\n• Elemente der Kodierungstheorie (Binärkodierungen, Stromkodierungen, Blockkodierungen, Entropiekodierungen (Shannon, Huffman), Quellkodierungen, Hybridkodierungen)\n• Praktisch relevante Digitalisierungen und Binärkodierungen für\n• Zahlen\n• Symbole/Glyphen\n• Texte\n• Sprache\n• Musik\n• Bilder\n• Vektorgrafik\n• Rastergrafik\n• Videos\nIm Praktikum werden begleitend Lösungen für Aufgabenstellungen der jeweiligen Themengebiete erarbeitet, in Programme für Computer der Von-Neumann-Architektur überführt (vorwiegend mit Hilfe von Flussdiagrammen) und hinsichtlich Effektivität und Effizienz analysiert.",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Tutorium und Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Weiterführende Literaturangaben zu den einzelnen Themengebieten befinden sich im Lehrbrief.",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 6.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Tutorium",
+          "sws": 1.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "dorka",
+      "lehrende": [
+        "dorka"
+      ],
+      "literatur": [
+        "rosen",
+        "pattersonhennessy"
+      ],
+      "platzierung": {
+        "semester": 1,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Studiertechniken und wissenschaftliches Arbeiten (Studier- und Präsentationstechniken)",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Nach erfolgreicher Teilnahme haben die Studierenden wesentliche nicht-fachliche Kompetenzen erworben, die für das weitere Studium notwendig sind. Die Studierenden lernen grundlegende Techniken und Methoden für eigenständiges und teamorientiertes Lernen kennen. Dabei bilden theoretische und praktische Inhalte zum Zeit- und Arbeitsmanagement, Studiertechniken sowie Organisationskompetenz und Selbstmanagement wesentliche Bausteine. Die Studierenden können ihren eigenen Lernprozess beobachten, dokumentieren und reflektieren.",
+      "inhalte": "• Organisation und Reflexion des eigenen Lernprozesses, Studientagebuch, Lern-, Konzentrations- und Entspannungstechniken, Erstellen von Wochen- und Lernplänen\n• Gruppendynamische Prozesse, Bildung von Lern- und Arbeitsgruppen\n• Lese- und Schreibetechniken\n• Kreativitäts- und Schreibtechniken, Postererstellung / Präsentationstechnik\n• Umgang mit LaTeX inkl. praktischer Übungen\n• Anforderungen an wissenschaftliche Ausarbeitungen, Typen von wissenschaftlichen Arbeiten\n• Formale Richtlinien\n• Literaturverwaltung- und Recherche\n• Zitate und Schreiben von Texten\n• Zeitplanung\n• Wie finde ich mein Thema\n• Exkurs: Vorarbeit und Durchführung der Bachelor-Arbeit am Ende des Studiums",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als seminaristischer Unterricht\nTheoretischer und praktischer Diskurs in den Präsenzveranstaltungen",
+      "formaleVoraussetzungen": "Termingerechte Anmeldung für die Ausarbeitung und das Referat, Einhalten der gesetzlichen Fristen",
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Kombinationsprüfung aus semesterbegleitender schriftlicher Ausarbeitung und einem Referat (Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "ruebsam",
+      "lehrende": [
+        "ruebsam"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 1,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Mathematik für Informatiker 2",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen die grundlegenden mathematischen Methoden zur Lösung ingenieurwissen-schaftlicher Aufgabenstellungen und können sie anwenden. Sie sind in der Lage, die Potenzreihen-entwicklung einer Funktion zu berechnen und bei der Approximation zu benutzen. Sie können reelle Funktionen mit Hilfe der behandelten Techniken integrieren und mit Vektoren und Matrizen umgehen, insbesondere bei Anwendungen in der analytischen Geometrie. Die Studierenden verstehen und üben Standardverfahren der linearen Algebra praktisch ein. Sie sind in der Lage, lineare Gleichungssysteme mit Hilfe des Gauß-Algorithmus zu lösen und die Determinante einer Matrix zu berechnen. Nach Abschluss der beiden Mathematik-Module sind die Studierenden mit fortgeschrittenem Vokabular und Methodik der Analysis und der linearen Algebra in einem Umfang vertraut, der sie in die Lage versetzt, mathematische Teilprobleme (aus beiden Gebieten der Mathematik) in der Informatik zu erkennen, geeignete Hilfsmittel für die Beschreibung und Lösung des Problems zu bestimmen und diese Problemlösung schließlich praktisch – aber mathematisch korrekt – umzusetzen.",
+      "inhalte": "• Integralrechnung\ndas bestimmte Integral, das Flächenproblem, allgemeine Definition des bestimmten Integrals, allgemeine Integrationsregeln und Eigenschaften des bestimmten Integrals, der Hauptsatz der Differential- und Integralrechnung, Grund- oder Stammintegrale, Integrationsmethoden, partielle Integration, Integration durch Substitution, Integration gebrochenrationaler Funktionen, uneigentliche Integrale\n• Vektorrechnung\nSkalare und vektorielle Größen, Vektor als Abbildung, dreidimensionaler Vektorraum, Vektoraddition und Multiplikation mit einem Skalar, Skalarprodukt, n-dimensionaler Vektorraum, lineare Abhängigkeit und Unabhängigkeit, Vektor- und Spatprodukt, analytische Geometrie\n• Matrizen und lineare Gleichungssysteme\nDefinition einer Matrix, Rechnen mit Matrizen, Matrizen als lineare Abbildungen, lineare Gleichungssysteme, Koeffizientenmatrix eines linearen Gleichungssystems, Zeilennormalform einer Matrix, Gauß-Jordan-Verfahren, Lösbarkeit linearer Gleichungssysteme, Berechnung der inversen Matrix, Determinanten",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzveranstaltungen in Form von seminaristischem Unterricht und Übungen",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Beherrschung des Stoffes aus Mathematik für Informatiker*innen 1",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Übung",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": "ruebsam",
+      "lehrende": [
+        "ruebsam"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 2,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Algorithmen und Datenstrukturen",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden lernen fundamentale Paradigmen, Fakten und Methoden der angewandten Informatik kennen und üben die Methoden praktisch ein. Sie verstehen das Zusammenspiel von Algorithmen und Computertechnik. Anhand exemplarischer Algorithmen für grundlegende Probleme der Informatik machen sie sich mit „algorithmischem Denken“ sowie einfachen Methoden für den Entwurf und die Analyse effizienter Algorithmen vertraut. Die Arbeit mit Algorithmen führt automatisch und natürlich zur Beschäftigung mit grundlegenden Datenstrukturen: Studierende lernen deren Eigenschaften kennen und verstehen, und sie erlangen die Kompetenz, geeignete Datenstrukturen für typische Einsatzszenarien auszuwählen. Grundlegende Überlegungen zur Effizienz von Algorithmen versetzen die Studierenden in die Lage, bei Verfügbarkeit alternativer Lösungsansätze den effizientesten auszuwählen und diese Auswahl mathematisch korrekt zu begründen.",
+      "inhalte": "• Darstellungsformen für Algorithmen\n• Einführung in Datenstrukturen (Stacks, Queues, verkettete Listen, Suchbäume)\n• Einführung in effiziente Algorithmen und Datenstrukturen (Bäume, Hashverfahren)\n• Effizienz und Korrektheit von Algorithmen\n• Worst-case-, Average-case- und Best-case-Betrachtung\n• Algorithmen für Suchen und Sortieren",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "dorka",
+      "lehrende": [
+        "dorka"
+      ],
+      "literatur": [
+        "cormen",
+        "ernst",
+        "herold",
+        "gumm"
+      ],
+      "platzierung": {
+        "semester": 2,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Imperative und prozedurale Programmierung",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen den strukturierten und den prozeduralen Programmierstil imperativer Programmiersprachen. Sie können für algorithmische Prozesse entsprechende Daten- und Programmkonstrukte der Programmiersprache Java wählen, beurteilen und nutzen. Hierbei lernen die Studierenden, verständliche und gut dokumentierte Java Quelltexte zu erzeugen. Sie können auftretende Probleme im Team gemeinsam lösen, sowie die Ergebnisse erläutern, demonstrieren und verteidigen. Sie sind in der Lage, erhaltene Hinweise in ihre Lösungen einzuarbeiten. Die Studierenden erlangen die Kompetenzen der Analyse- und Synthesefähigkeit. Sie können Wissen selbständig erarbeiten, aufbereiten und weitergeben. Die kommunikativen Kompetenzen werden durch Teamarbeit und Forenkommunikation gestärkt.",
+      "inhalte": "• Quelltexte der Java Programmierung\n• Aufbau und Strukturkonventionen\n• Elemente und Namenskonventionen\n• Strukturierte Java Programmierung\n• Datentypen, Variablen, Konstanten, Literale\n• Einfache und komplexe Datentypen\n• Anweisungen, Ausdrücke und Operatoren\n• Kontrollstrukturen\n• Prozedurale Java Programmierung\n• Deklaration, Signatur und Nutzung einer Methode\n• Überladen von Methoden\n• Methoden mit variablen Anzahlen von Parametern\n• Methoden für den Zufall\n• Generische, rekursive und anonyme Methoden\n• Fehlertolerante und nebenläufige Methoden\n• Methoden für den Zugriff auf System-Ressourcen\n• Methoden für einfache und für komplexe Datentypen\n• Methoden für Dateizugriffe und für Datenströme",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Modul „Grundlagen der Programmierung“",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Java ist auch eine Insel online: http://openbook.rheinwerk-verlag.de/javainsel/\nOracle Java Dokumentationen (https://docs.oracle.com/en/java/javase)",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "schoeneberg",
+      "lehrende": [
+        "schoeneberg"
+      ],
+      "literatur": [
+        "abts",
+        "ullenboom"
+      ],
+      "platzierung": {
+        "semester": 2,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Rechnerarchitektur",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden entwickeln ein Verständnis für die Vorgänge, die in einem einfachen Prozessor mit skalarer oder superskalarer Pipeline bei der Verarbeitung von Maschinencode ablaufen. Zu diesem Zweck haben sie auch Grundkenntnisse in Assemblerprogrammierung für eine Maschinenarchitektur erworben. In einer virtuellen Maschine haben die Studierenden die Tool-Chain für die Assembler-Entwicklung und die Integration von Assembler- und C-Code an praktischen Beispielen eingeübt. Für einfache Architekturen und konkrete Beispielprogramme können die Studierenden angeben, welche Abhängigkeiten zwischen Instruktionen der Prozessor bei der Ausführung beachten muss und welche Auswirkungen auf die Performance das hat. Ein über den Kurs hinausgehendes Kompetenzziel ist, das Bewusstsein dafür zu entwickeln, dass Anwendungen, die in einer Hochsprache entwickelt wurden, letztlich in Form von Maschinencode durch die CPU verarbeitet werden.",
+      "inhalte": "• Rechneraufbau: Computer-Kategorien, Hauptplatine, Busse für Erweiterungskarten, Prozessor, Chipsatz, Beispiele (Ansteuerung von Tastatur und Festplatte), Geschichte (von-Neumann- und Harvard-Architektur)\n• Assembler-Programmierung (praktisch): x86-Assembler, Register, Arithmetik und Logik, Speicherzugriff, Variablen, Sprungbefehle, Stack, Unterprogramme, Integration C/Assembler\n• Assembler-Sprachen (theoretisch): Adressierungsarten, Befehlssatzarchitektur\n• Performance-Steigerung: Pipelining, RISC/CISC, Pipeline-Hemmnisse, Superskalare Architekturen, Reorder Buffer\n• Parallel Computing: Cluster, Message Passing, Shared Memory, Grid Computing, Cloud, * as a Service (*aaS), verteilte Dateisysteme",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Studiensemester laut Modulblatt: 4. Semester",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "esser",
+      "lehrende": [
+        "esser"
+      ],
+      "literatur": [
+        "hennessypatterson",
+        "boettcher"
+      ],
+      "platzierung": {
+        "semester": 2,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Datenbanken 1",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden verstehen, wie sich Daten in einer relationalen Datenbank speichern lassen, und sie sind in der Lage, eine solche Datenbank selbst zu entwerfen – zunächst formal und dann praktisch durch die Angabe der nötigen SQL-Befehle. Sie kennen wichtige Eigenschaften von Tabellen (etwa die Relevanz von Primär- und Fremdschlüsseln), und sie können Anfragen an eine Datenbank formulieren, um Informationen zu extrahieren und zu kombinieren. Durch den Einsatz von Selbststudienmaterial (Lehrbrief) erwerben die Studierenden eine zusätzliche Lernkompetenz: das selbstständige Erarbeiten von Themen aus einer schriftlichen Abhandlung.",
+      "inhalte": "• Einführung in die Datenmodellierung\n• kurze Einführung ins Relationenmodell\n• Vorgehensmodell zur Herleitung einer Datenbankstruktur\n• Einführung in SQL, insbes. Tabellenstrukturanweisungen, Abfragen einzelner Tabellen, einfache Verbundanweisungen, Anzeigeaufbereitungen\n• Prinzipieller Aufbau einer relationalen Datenbank",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Grundlagen der Programmierung, Imperative und Prozedurale Programmierung",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "klug",
+      "lehrende": [
+        "klug"
+      ],
+      "literatur": [
+        "elmasri",
+        "heuer",
+        "klettke",
+        "klug",
+        "lausen",
+        "saake"
+      ],
+      "platzierung": {
+        "semester": 3,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Rechnernetze 1",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden erlangen die die theoretischen und praktischen Kompetenzen zur bedarfsgerechten Planung und Weiterentwicklung sowie zum Betrieb der Netzwerkinfrastruktur eines kleinen Unternehmens. Sie beherrschen hierbei insbesondere die in der Praxis relevanten Techniken und Protokolle zur Realisierung von Rechnernetzen im LAN- und WAN-Bereich, wobei der Fokus auf der Internet-Protokoll-Familie liegt. Die Studierenden können Netzwerke auf Basis des TCP/IP- und des OSI-Modells modellieren. Durch den Einsatz von Selbststudienmaterial (E-Learning-Kurs) erwerben die Studierenden eine zusätzliche Lernkompetenz: das selbstständige Erarbeiten von Themen durch einen interaktiven Online-Kurs.",
+      "inhalte": "• Beschreibung der Funktionsweise eines Datennetzwerks (OSI- und TCP/IP-Modell, strukturierte Verkabelung, aktive Netzwerkkomponenten, LAN, WAN)\n• Planung und Implementierung eines kleinen geswitchten Netzwerks (Ethernet-Technologien, Zugriffsverfahren, Datenübertragung, Netzwerksegmentierung)\n• Planung und Implementierung eines IP-Adressen-Konzepts und der IP-Dienste für ein kleines Firmennetzwerk (IPv4, IPv6, Subnetze, NAT, DNS, DHCP)\n• Planung und Konfiguration eines kleinen Routernetzwerks (statische und Default-Routen, RIPv2)\n• WLAN-Grundkenntnisse und -Konfiguration (WLAN-Standards, SSID, Accesspoint, Kanäle, WEP, WPA, WPA2)\n• kurze Einführung in Grundbegriffe der Netzwerksicherheit (Bedrohungen, Vorgehen zur Entwicklung einer umfassenden Security Policy, Abwehrmaßnahmen)\n• Planung und Konfiguration von einfachen nicht redundanten seriellen WAN-Verbindungen",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzveranstaltungen in Form von Praktika",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Mathematik für Informatiker*innen 1",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "RFCs nach Ankündigung in der Vorlesung",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "ruebsam",
+      "lehrende": [
+        "ruebsam"
+      ],
+      "literatur": [
+        "kappes",
+        "badach",
+        "washburn",
+        "barth"
+      ],
+      "platzierung": {
+        "semester": 3,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Grundlagen der objektorientierten Programmierung",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden können Entwicklungsumgebungen einsetzen, um Programme zu erstellen. Sie kennen die Werkzeuge der einzelnen Arbeitsschritte zur Programmerstellung sowie die benötigten Systemkomponenten und sind somit in der Lage, für spezifische Anforderungen Programme zu erstellen. Sie können die Grundprinzipien der objektorientierten Programmierung in eigenen Programmen anwenden und Applikationen mit gegebenen Entwurfsmustern – unter Verwendung von Klassenhierarchien und Vererbungen – entwerfen. Sie beherrschen das Fachvokabular der Objektorientierung und können theoretische Konzepte wie Vererbung und Sichtbarkeit erklären und begründen, welche Vorteile gegenüber rein prozeduraler Programmierung bestehen. Die Studierenden sind in der Lage, auftretende Probleme beim Entwurf und bei der Programmierung im Team gemeinsam zu lösen, die Ergebnisse zu erläutern, zu demonstrieren und zu verteidigen. Sie können erhaltene Hinweise in ihre Lösungen einarbeiten. Die Studierenden erlangen die Kompetenzen der Analyse- und Synthesefähigkeit. Sie sind in der Lage, Wissen selbständig zu erarbeiten, aufzubereiten und weiterzugeben. Die kommunikativen Kompetenzen werden durch Teamarbeit und Forenkommunikation gestärkt.",
+      "inhalte": "Unter Verwendung der Programmiersprache Java werden folgende Inhalte vermittelt, demonstriert und erprobt:\n• Objektorientierte Modellierung\n• Akteure / Rollen / Auftraggeber-Auftragnehmer-Prinzip\n• Klassen / Objekte / Schnittstellen / Pakete\n• Modularisierung / Abstraktion / Vererbung\n• Vielgestaltigkeit (Polymorphismus) / Kapselung\n• Objektorientierte Implementierung\n• Abstrakte und geschachtelte Klassen\n• Schnittstellen mit Default-Implementierungen\n• Funktionale Schnittstellen und Lambda-Ausdrücke\n• Generische Klassen und Schnittstellen\n• Klassen und Schnittstellen für Sammlungen (Set / List / Map)\n• Klassen für Ausnahme- und Fehlerbehandlungen\n• Klassen und Schnittstellen für Nebenläufigkeit (Multithreading)\n• Klassen für Datentransfers",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Modul „Imperative und Prozedurale Programmierung“",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Java ist auch eine Insel online: http://openbook.rheinwerk-verlag.de/javainsel/\nOracle Java Dokumentationen (https://docs.oracle.com/en/java/javase)",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "schoeneberg",
+      "lehrende": [
+        "schoeneberg"
+      ],
+      "literatur": [
+        "abts",
+        "ullenboom"
+      ],
+      "platzierung": {
+        "semester": 3,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 4
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Software Engineering",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden sind in der Lage, Softwareprodukte systematisch zu erstellen. Dazu haben sie sich theoretisch und praktisch in gängige Techniken des Software Engineering eingearbeitet. Sie können insbesondere im direkten Gespräch mit Nicht-Informatiker*innen eine erste Anforderungsanalyse erstellen. Sie beherrschen die Modellierung in UML und die Umsetzung mit einer objektorientierten Programmiersprache. Dazu gehört auch, unter verschiedenen Software-Architekturmodellen das oder die passenden Modelle begründet auszuwählen. Über die technischen Fähigkeiten hinaus haben die Studierenden Projektmanagement-Kompetenzen (u.a. klassisch und agil) erworben und sich auch mit den Themen Dokumentation und Systemtest befasst.",
+      "inhalte": "• Überblick über Historie der Softwareentwicklung: Spiralmodell, V-Modell und Prototyping-Ansätze\n• Erstellung objektorientierter Software\n• Anwendung der Unified Modeling Language\n• Patterns\n• Entwicklungstechniken (Entscheidungsbäume, -tabellen)\n• Architekturmodelle für Software\n• Dokumentation\n• Systematisches Testen\n• Vorgehensmodell mit\n• Anforderungsanalyse\n• Problembereichsanalyse\n• iterativ inkrementelle Komponentenentwicklung\n• Systemtest\n• Einführung Projektmanagement",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Grundlagen der Programmierung, Imperative und Prozedurale Programmierung, Grundlagen oder objektorientierten Programmierung, Datenbanken 1",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "arinir",
+      "lehrende": [
+        "arinir"
+      ],
+      "literatur": [
+        "balzert1",
+        "balzert2",
+        "hbalzert",
+        "goll1",
+        "goll2",
+        "summerville",
+        "rupp"
+      ],
+      "platzierung": {
+        "semester": 4,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Programmierung mit Python",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Python gilt als eine der zugänglichsten Programmiersprachen für Anfänger*innen und genießt eine breite Akzeptanz in der Industrie, insbesondere durch seine Anwendung in vielen Bereichen der Informatik. In diesem Kurs erhalten die Studierenden einen umfassenden Einblick in die Grundlagen der Programmierung mit Python. Sie lernen, wie sie die Sprache effektiv für die Lösung realer Probleme einsetzen können. Durch praktische Beispiele und Übungen entwickeln sie ein intuitives Verständnis für den Aufbau und die Funktionsweise von einfachen Programmen. Am Ende des Kurses werden die Studierenden in der Lage sein, eigene kleine bis mittelgroße Python-Programme zu schreiben, bestehenden Code zu analysieren und zu verbessern und grundlegende Algorithmen und Datenstrukturen zu implementieren. Die Ziele des Kurses sind:\n• die grundlegenden Funktionen der Programmiersprache Python zu vermitteln\n• den Studierenden das Schreiben von prozeduralen, sowie grundlegend auch objektorientierten und funktionalen Programmen in Python zu ermöglichen\n• wichtige Datenstrukturen und Algorithmen anhand von Python Programmen einzuführen\n• den Funktionsumfang von Programmen durch Verwendung geeigneter Module aus der Python-Standardbibliothek zu erweitern\n• die Studierenden zu dabei zu unterstützen, ein gutes Verständnis für die Grundlagen der Programmierung und von Entwurfsmustern zu erlangen\n• professionelle Programmiertechniken und einen guten Programmierstil zu vermitteln Nach Abschluss des Kurses werden die Studierenden in der Lage sein:\n• Grundlegende Python-Programme zu entwickeln und zu debuggen\n• die Konzepte der prozeduralen und objektorientierten Programmierung zu verstehen und\n• anzuwenden\n• verschiedene Datenstrukturen in Python effektiv zu nutzen\n• Modularität und wiederverwendbaren Code durch das Verständnis von Funktionen und Klassen zu fördern.\n• grundlegende Algorithmen zu implementieren und deren Anwendung zu verstehen",
+      "inhalte": "Einführung in die (Python-) Programmierung\n• Ausführen von Python-Code (interaktive Sitzungen, Jupyter Notebooks)\n• Grundlegende Sprachelemente (Datentypen und Operationen, Bezeichner, Skalare- und Sequenzielle- Datentypen, Kontrollfluss, String-Manipulation) Funktionen\n• Argumente\n• Rückgabewerte\n• Rekursion\nEin-/Ausgabe\n• Standardausgabe\n• Dateien\nModularisierung\n• Module und Pakete\n• Standardbibliothek\nNicht-imperative Programmierparadigmen\n• Grundlagen der Objektorientierung (Klassen und Objekte, Attribute und Methoden, Vererbung) Programmierstil\n• Ausnahmebehandlung\n• Testen von Programmen\n• Effiziente Programmierung, Laufzeiten messen/Benchmarking\nAusgewählte Pakete der Standardbibliothek\n• Mathematik und Statistik: Grundlegende mathematische Operationen und Zufallszahlen (z.B. math, random)\n• Daten und I/O: Lesen und Schreiben von JSON und CSV-Dateien, Objektserialisierung (z.B. json, csv, pickle, io)",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als seminaristischer Unterricht",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "gogolin",
+      "lehrende": [
+        "gogolin"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 4,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Datenbanken 2",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Studierende haben ihre im Modul „Datenbanken 1“ erworbenen Kenntnisse erweitert und beherrschen nun die Datenmodellierung, insbesondere den Einsatz von Verbundanweisungen und Unterabfragen; in SQL formulieren sie anspruchsvolle (z. B. mengenbasierte) Anweisungen. Sie haben erste Erfahrungen in der Nutzer-/ Rollen- und Rechteverwaltung eines Datenbanksystems und können Sichten (Views) erstellen. Die Studierenden haben außerdem die Programmierung innerhalb von Datenbanksystemen anhand von Stored Procedures, Triggern und Transaktionen praktisch eingeübt.",
+      "inhalte": "• Modellierung von Datenbanken\n• Normalisierung\n• mengenalgebraische Grundlagen und Verbundanweisungen\n• Unterabfragen\n• skalare Unterabfragen, Listenabfragen\n• Unterabfragen in Ergebnisspalten\n• Unterabfragen als Datenquellen\n• Zusammenhang Unterabfragen und Gruppierungen\n• Unterabfragen zur Wertebereichseinschränkung\n• mengenmäßige Weiterverarbeitung von Selektionsergebnissen\n• Umgang mit Benutzerrechten in Form von Einzelberechtigungen und Benutzerrollen\n• Benutzersichten auf Datenbestände\n• Umgang mit Stored Procedures\n• Verwendung von Triggern",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": "grundlegende Kenntnisse relationaler Datenbanken und SQL nachgewiesen durch eine Prüfungsleistung, z.B. eine Klausur",
+      "inhaltlicheVoraussetzungen": "Grundkenntnisse in Java",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "klug",
+      "lehrende": [
+        "klug"
+      ],
+      "literatur": [
+        "elmasri",
+        "heuer",
+        "klettke",
+        "klug",
+        "lausen",
+        "saake"
+      ],
+      "platzierung": {
+        "semester": 4,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Anwendungsentwicklung, Künstliche Intelligenz",
+        "position": 4
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Rechnernetze 2",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Aufbauend auf dem Modul „Rechnernetze 1“ haben die Studierenden im Modul „Rechnernetze 2“ die theoretischen und praktischen Kompetenzen erworben, die nötig sind, um die Netzwerkinfrastruktur eines mittelständischen Unternehmens mit mehreren weltweit verteilten Standorten bedarfsgerecht zu planen, zu betreiben und weiterzuentwickeln. Sie können geroutete Netzwerke planen und konfigurieren, und sie haben an praktischen Beispielen die Möglichkeiten zur Fehlersuche und -behebung eingeübt. Sie sind auch für Sicherheitsaspekte in diesem Umfeld sensibilisiert. Für die Anbindung entfernter Standorte haben die Studierenden sich praktisch mit WAN- und VPN-Verbindungen nach verschiedenen Protokollen beschäftigt. Sie können nach Analyse der konkreten Anforderungen in einem Beispielunternehmen begründete Vorschläge für den Technologieeinsatz machen.",
+      "inhalte": "• Konfiguration von Switchen und der Kommunikation zwischen Switchen (VLAN, Trunk, Port Security, Spanning Tree)\n• Entwicklung und Umsetzung des IP-Adressen-Konzepts für ein mittelständisches Unternehmen (VLSM, CIDR, Route-Aggregation, IPv4, IPv6)\n• Planung, Konfiguration und Fehlersuche in gerouteten Netzwerken (OSPF)\n• Planung, Implementierung und Fehlersuche von NAT und Access Control Listen für einen Unternehmensstandort",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzveranstaltungen als Praktika",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Rechnernetze 1",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "ruebsam",
+      "lehrende": [
+        "ruebsam"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 4,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Systemintegration",
+        "position": 5
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Webentwicklung Frontend",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden können auf der Basis clientseitiger Technologien (HTML, CSS, Javascript) einfache Webanwendungen erstellen und dabei existierende, einfache REST-APIs einbinden. Sie verstehen die Unterschiede zwischen einer Webanwendung und einer klassischen Anwendung und können die Vor- und Nachteile einer Webanwendung für einen konkreten Anwendungsfall beurteilen. Die Studierenden kennen die Funktionsweise von Single-Page-Anwendungen und verstehen das dabei notwendige Zusammenwirken von Front- und Backend. Darüber hinaus können sie Tools für das Testen und das Debugging von Frontendkomponenten verwenden.",
+      "inhalte": "• HTML\n• Cascading Style Sheets\n• Javascript\n• Frameworks wie z.B. jQuery, bootstrap, Angular, React\n• Authentisierungsverfahren in Webanwendungen\n• Anbindung von REST-APIs per http",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Praktische Prüfungen\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "gawron",
+      "lehrende": [
+        "gawron"
+      ],
+      "literatur": [
+        "duckett",
+        "selfhtml"
+      ],
+      "platzierung": {
+        "semester": 5,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Grundlagen Betriebssysteme",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden lernen die theoretischen Grundlagen der Betriebssysteme kennen und erkennen, dass verschiedene Teilkomponenten eines Betriebssystems Algorithmen und Strategien umsetzen, wodurch Betriebssysteme für verschiedene Anwendungsfelder besser oder schlechter geeignet sind. Studierende können für Prozesse und Threads die wichtigsten Standardzustände erklären und können erläutern, wann und wie ein Zustandswechsel erfolgt. Sie können Beispiele für Synchronisationsprobleme konstruieren und die gängigen Synchronisationsmechanismen (Mutexe, Semaphore) theoretisch und praktisch einsetzen, um diese Probleme zu beheben. Im praktischen Bereich haben die Studierenden Erfahrungen mit Prozess- und Thread-Erzeugung sowie Synchronisation in C-Programmen unter Linux gesammelt. Die Studierenden können verschiedene Scheduler (genauer: Scheduling-Strategien) unterscheiden und erklären, wie diese funktionieren. Sie können grob erklären, welche Schritte der Scheduler beim „Um-schalten“ von einem Prozess zum anderen (dem so genannten context switch) abarbeiten muss. Durch praktische Übungen werden die theoretischen Konzepte als unmittelbar für den Alltag eines Software-Entwicklers relevant erfahren; die Studierenden können erläutern, wie der Einsatz von Standardmethoden (etwa für Dateizugriff) über verschiedene Ebenen von Bibliotheken und System Calls zu einer Nutzung von Betriebssystemdiensten führt.",
+      "inhalte": "• Geschichte und Grundlagen: BIOS-Funktionen, Speichern auf Datenträgern, Multitasking\n• Prozesse: Prozessbegriff, Prozesskontrollblock, Kapselung, Speichernutzung, Prozessbäume, Parent-Child-Beziehung zwischen Prozessen, Zustandsübergänge, Prozessverwaltung (Unix), Priorität, User Mode vs. Kernel Mode, System Calls\n• Scheduling: Anforderungen an Scheduler, kooperatives und unterbrechendes (präemptives) Scheduling, Verfahren (First Come First Served, Shortest Job First, Shortest Remaining Time, Round Robin, Prioritäten-Scheduler, Lotterie-Scheduler, Multi-Level-Verfahren), Context Switch\n• Multi-Threading: Kernel- vs. User-Level-Threads, Thread-Programmierung (Java, C++, POSIX/C)\n• Synchronisation: Race Conditions, kritische Bereiche, gegenseitiger Ausschluss, Locking, Test-and-set-lock, Mutexe, Semaphore, Barrieren, Prozesskommunikation (Pipes, Shared Memory, Signale)\n• Deadlocks: Ressourcentypen, Deadlock-Bedingungen, Erkennung, Vermeidung\n• Dateisysteme: Geräte, Partitionen, Interrupt-Behandlung, virtuelles Dateisystem, Treiberhierarchie, Standard-System-Calls (Unix)\n• Speicherverwaltung: feste und dynamische Partitionierung, Segmentierung, Relokation, Paging, Shared Memory, Copy-on-Write, Auslagerungsspeicher",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "esser",
+      "lehrende": [
+        "esser"
+      ],
+      "literatur": [
+        "tanenbaum",
+        "ehses",
+        "stallings",
+        "silberschatz",
+        "ulix"
+      ],
+      "platzierung": {
+        "semester": 5,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Design Patterns in der objektorientierten Programmierung",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden verstehen die Bedeutung von Design Patterns als Hilfsmittel, mit denen sich häufig auftretende Problemstellungen in der Softwareentwicklung lösen lassen, und sie können wichtige, in der objektorientierten Programmierung häufig verwendete Design Patterns in ihrer Struktur und Logik wiedergeben. Im Praktikum lernen sie diese Design Patterns an konkreten Beispielen kennen. Sie können für die selbständige Lösung von konkreten Problemstellungen für die Auswahl eines oder mehrerer Design Patterns argumentieren und diese im Anschluss in der Programmiersprache Java einsetzen und implementieren. Nach Abschluss der Veranstaltung verfügen die Studierenden über ein „Vokabular“ an Design Patterns, so dass sie in Standardsituationen schnell darauf zurückgreifen können. Damit steht ihnen mehr Zeit für die Lösung der neuartigen Probleme in einem größeren Projekt zur Verfügung.",
+      "inhalte": "• Wiederkehrende Problemstellungen in der Objektorientierten Programmierung\n• Klassendiagramme als Mittel zur Darstellung eines Entwurfsmusters\n• Erzeugungsmuster (Factory Pattern, Singleton)\n• Strukturmuster (Adapter, Facade, Decorator, Proxy)\n• Verhaltensmuster (Iterator, Observer, Command, Memento)\n• Umsetzung von Design Patterns in Java",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Grundlagen der Objektorientierten Programmierung",
+      "pruefungsform": "Hausarbeit mit Fachvortrag\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "gawron",
+      "lehrende": [
+        "gawron"
+      ],
+      "literatur": [
+        "gamma"
+      ],
+      "platzierung": {
+        "semester": 5,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Anwendungsentwicklung",
+        "position": 4
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Datenanalyse und Visualisierung",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen die wichtigsten Methoden um Daten zu aufzubereiten, zu beschreiben und darzustellen. Ihnen sind die Grundbegriffe der deskriptiven Statistik vertraut, Sie können statistische Kennwerte für Datensätze ermitteln und visualisieren. Sie erwerben die Fähigkeit mit Hilfe von Verfahren der mathematischen Statistik Probleme zu analysieren, zu modellieren und zu lösen. Die Studierenden können Algorithmen für instanzbasiertes Lernen und zur Clusteranalyse erklären und mit geeigneten Werkzeugen umsetzen.",
+      "inhalte": "Deskriptive Statistik\n- Darstellung von Daten (Tabellen, Diagramme)\n- Lageparameter (Modus, Median, Mittelwerte)\n- Streuungsparameter (Spannweite, Standardabweichung, Varianz)\n- Strukturparameter (Kovarianz, Korrelationskoeffizient)\n- Kennwerte (Erwartungswert, Varianz, Standardabweichung, Kovarianz, …)\n- Skalenniveau\nInduktive Statistik\n- Likelihood/Maximum-Likelihood-Methode\n- Schätzer und Konfidenzintervalle\n- Hypothesentests\n- Markov Ketten, Hidden Markov Modelle\n- Bayes Klassifikator\n- Bayessches Netze\nInstanzbasierte Klassifikation\n- K-NN\n- Kernelmethoden, SVM\nClusteranalyse, z.B.\n- hierarchische Clusteranalyse\n- DBSCAN\n- k-Means\nMerkmalsreduktion, z.B.\n- PCA\n- SVD\n- t-SNE\n- Isomap",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausurarbeit\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "kuzmic",
+      "lehrende": [
+        "kuzmic"
+      ],
+      "literatur": [
+        "koch"
+      ],
+      "platzierung": {
+        "semester": 5,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Systemintegration, Künstliche Intelligenz",
+        "position": 5
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Webentwicklung Backend",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden können das Backend einer einfachen Webanwendung erstellen und dabei sowohl die funktionalen Aspekte (Umsetzung von Use-Cases, Datenpersistenz) als auch nicht-funktionale Aspekte (Skalierbarkeit, Schutz vor gängigen Angriffen wie XSS und XSRF) angemessen berücksichtigen. Sie verstehen den Einfluss der Anwendungsarchitektur auf Skalierbarkeit und Sicherheit einer Webanwendung und die Bedeutung eines Zonenmodells, können mithilfe von Werkzeugen wie OpenAPI zu einem gegebenen Anwendungsfall ein API entwerfen und es implementieren. Die Studierenden können geeignete Authentisierungsverfahren für eine Webanwendung auswählen und implementieren, und sie können geeignete Strategien für den Test und das Deployment einer Webanwendung entwickeln.",
+      "inhalte": "• Serverseitige Frameworks wie z.B. NodeJS oder PHP\n• Anbindung von Datenbanken in Webanwendungen\n• Spezifikation von REST-APIs\n• Authentisierungsverfahren in Webanwendungen\n• Test von REST-APIs",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": "Webentwicklung Frontend",
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Praktische Prüfung\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "gawron",
+      "lehrende": [
+        "gawron"
+      ],
+      "literatur": [
+        "springer",
+        "bojinov"
+      ],
+      "platzierung": {
+        "semester": 6,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "IT-Projektmanagement",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden\n• verfügen über ein grundlegendes, strukturiertes Verständnis zentraler Aufgaben, Prinzipien und Methoden des IT‑Projektmanagements\n• können typische Projektphasen von der Initiierung über Planung, Schätzung und Steuerung bis zum Abschluss methodisch einordnen und anwenden\n• sind in der Lage, sich in unterschiedlichen Projektkontexten sicher zu orientieren und konstruktiv in Projektteams mitzuwirken\n• besitzen die Kompetenz, geeignete Vorgehensmodelle auszuwählen und deren Einsatz im Projekt zu begründen\n• können wesentliche Werkzeuge zur Analyse, Planung, Überwachung und Dokumentation von Projekten zielgerichtet einsetzen\n• sind befähigt, grundlegende Leitungs‑ und Koordinationsaufgaben in IT‑Projekten zu übernehmen\n• wenden in Praktika und Fallbeispielen zentrale Techniken praktisch an und reflektieren deren Wirkung im gesamten Projektlebenszyklus",
+      "inhalte": "• Grundlagen des IT‑Projektmanagements\nBegriffe und Merkmale von Projekten; Projektphasen und Projektlebenszyklus; Aufgaben, Rollen und Verantwortlichkeiten; Methoden, Instrumente und Werkzeuge; Erfolgsfaktoren und typische Herausforderungen.\n• Besonderheiten von Softwareprojekten\nCharakteristika und Risiken softwareintensiver Vorhaben; technische und organisatorische Einflussfaktoren; Schnittstellen zwischen Entwicklung, Betrieb und Qualitätssicherung.\n• Vorgehensmodelle in IT‑Projekten\nKlassische, hybride und agile Modelle; Auswahl und Einsatz von Vorgehensmodellen in unterschiedlichen Projektkontexten.\n• Projektinitialisierung und Definitionsphase\nMachbarkeitsanalysen; Zieldefinition; Lasten‑ und Pflichtenheft; Projektorganisation und Rollen; Kick‑off‑Gestaltung; Anforderungsmanagement; Verfahren zur Aufwands‑ und Laufzeitschätzung.\n• Projektplanung\nStrukturierung in Arbeitspakete; Erstellung von Projektstruktur‑, Ablauf‑, Termin‑, Ressourcen‑ und Kostenplänen; Qualitätsplanung und Risikobetrachtung.\n• Projektsteuerung und Durchführung\nProjektcontrolling; Fortschrittsmessung; Änderungsmanagement; Teamführung und Kommunikation; Qualitätssicherung; laufende Projektdokumentation.\n• Projektabschluss\nAbschlusspräsentation und ‑bericht; Abschlussworkshop; Übergabe und Nachbetreuung; Auflösung der Projektorganisation; Lessons Learned und Reflexion.\n• Multiprojekt‑ und Portfoliomanagement\nGrundlagen paralleler Projektsteuerung; Priorisierung, Ressourcenabgleich und Koordination mehrerer Projekte.",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Grundlagen der imperativen und der objektorientierten Programmierung",
+      "pruefungsform": "Portfolio\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "dorka",
+      "lehrende": [
+        "dorka"
+      ],
+      "literatur": [
+        "pmbok",
+        "kuster",
+        "oregan",
+        "alam",
+        "jakoby",
+        "preussig",
+        "tiemeyer",
+        "epping",
+        "meredith",
+        "demarco"
+      ],
+      "platzierung": {
+        "semester": 6,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Graphen, Codes und Automaten",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden erwerben Grundlagenwissen aus den Bereichen Graphentheorie, Kodierung (Kompression und Kryptographie) und Automaten / formale Sprachen. Sie üben den Umgang mit den geläufigen Graphentypen ein, was das Durchführen gängiger Graphenalgorithmen (etwa: Breiten- und Tiefensuche, Suche nach kürzesten Wegen) einschließt. Die Studierenden erfahren im Themengebiet Kodierung – auch durch praktische Übungen – u. a., dass und warum kein Code beliebige Datensätze komprimieren kann und warum für eine nicht brechbare Verschlüsselung aufwendige Verfahren und ein tieferer Einstieg in die Mathematik notwendig sind. Sie können für unterschiedliche Kommunikationssituationen begründet ein symmetrisches oder asymmetrisches Verschlüsselungsverfahren auswählen. Formale Sprachen sind über Grammatiken oder über erkennende Automaten definierbar. Die Studierenden lernen beide Darstellungsformen (und deren Äquivalenz) für zwei Sprachklassen kennen und üben den praktischen Umgang damit ein – u. a. auch durch die Arbeit mit regulären Ausdrücken, die ein beliebtes Werkzeug in vielen Programmier- und Skriptsprachen sind.",
+      "inhalte": "• Graphentheorie: Gerichtete und ungerichtete Graphen, mit und ohne Gewicht, Inzidenz, Adjazenz, Breitensuche, Tiefensuche, topologisches Sortieren, minimale Spannbäume, Algorithmen von Kruskal und Prim, kürzeste Pfade, Relaxierung, Algorithmen von Bellman-Ford und Dijkstra\n• Datenkompression: Präfixfreie Codes, Shannon-Kodierung, Shannon-Fano-Kodierung, Huffman-Kodierung, erweiterte Huffman-Kodierung, arithmetische Codes, Wörterbuchtechniken, LZW\n• Kryptographie: Grundlagen der Zahlentheorie, Restklassenring ℤ/nℤ, GGT-Berechnung, modulare lineare Gleichungen, RSA-Verfahren, Signieren und verifizieren\n• Automatentheorie und formale Sprachen: endliche deterministische / nicht-deterministische Automaten, reguläre Ausdrücke, Typ-3-Grammatik, kontextfreie Sprachen, Chomsky-Normalform, Cocke-Younger-Kasami-Algorithmus für das Wortproblem, Kellerautomaten",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "esser",
+      "lehrende": [
+        "esser"
+      ],
+      "literatur": [
+        "cormen",
+        "vossen",
+        "socher"
+      ],
+      "platzierung": {
+        "semester": 6,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Mobile Applikationen",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden sind in der Lage, mobile Applikationen auf Basis der gängigen vier Entwicklungsparadigmen zu entwickeln: Mobile Web-Apps, hybride Apps, Cross-Plattform-Apps sowie native Apps. Sie haben insbesondere vertiefte Kenntnisse über die Architektur der Android-Plattform erworben, und sie beherrschen den Umgang mit der Entwicklungsumgebung Android Studio. Den Einsatz von Android-App-spezifischen Elementen wie etwa Intents haben sie eingeübt, und sie können bei Konzeption und Implementierung die Besonderheiten von mobilen Anwendungen berücksichtigen. Im Zuge der Arbeit mit Activity Layout Designs haben die Studierenden auch den Umgang mit der Auszeichnungssprache XML vertieft.",
+      "inhalte": "• Paradigmen für die Entwicklung mobiler Endgeräte\n• Mobile Web-Anwendungen auf Basis des Ionos- und Vue.js-Frameworks\n• Native Entwicklung mobiler Anwendungen mit Android\n• Architektur der Android-Plattform\n• Activities und ihr Lebenszyklus\n• Views und Layouts\n• Intents\n• Menüs und Navigation\n• Maps (Google und Open Street Map)\n• Sensoren\n• Bar- und QR-Codes",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Grundlagen der Objektorientierten Programmierung",
+      "pruefungsform": "Klausur, semesterabschließende Abschlussarbeit, Portfolio\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "ISBN 978-3-662-67412-3",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "arinir",
+      "lehrende": [
+        "arinir"
+      ],
+      "literatur": [
+        "arinir"
+      ],
+      "platzierung": {
+        "semester": 6,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Anwendungsentwicklung",
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Unix-artige Betriebssysteme",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden erwerben praktische Fertigkeiten im Bereich der Systemadministration (insbesondere Prozessverwaltung und Dateisysteme) und der Shell-Programmierung auf Unix-Systemen. Sie haben im Rahmen der Lösung konkreter Verwaltungsaufgaben u. a. prozedurale Standardelemente der Programmierung (Variablen, Schleifen, Fallunterscheidung, Unterprogramme) wiederholt und im Zusammenhang von Shell-Skripten eingeübt. Damit verbunden ist auch, sich über die unterschiedlichen Ansätze bei der Anwendungsentwicklung und der Shell-Programmierung bewusst zu werden und z. B. „einen schnellen Hack“ im Umfeld der Systemadministration anders als bei der Anwendungsentwicklung zu bewerten. Studierende sind sicher im Umgang mit der Shell auf einem Linux-System (Debian) und können fehlende Software nachinstallieren. Sie kennen diverse Standardtools der Linux-/Unix-Welt und sind mit dem Baukasten-Paradigma vertraut, nach dem spezialisierte, monothematische Werkzeuge durch geschickte Kombination (Shell-Skripte, Pipelines) zu einer Problemlösung zusammengebaut werden.",
+      "inhalte": "• Tools für die Systemadministration unter Linux und Grundlagen der Linux-Standard-Shell (Bash)\n• Die Inhalte werden anhand von konkreten Problemen und Problemlösungen vorgestellt, wobei sich neue syntaktische Elemente (etwa: Schleifen) und der Einsatz neuer Tools jeweils aus der Aufgabenstellung ergeben\n• Shell-Grundlagen: Interaktive Shell-Sitzung vs. Shell-Skript, Datei- und Verzeichnisoperationen, History, Shell- und Umgebungsvariablen, Umleitungen, Pipes, Manpages, Editor vi, Administrator root\n• Shell-Programmierung: Strings, Arrays, Dictionaries, Wildcards, Schleifen, Vergleichsoperationen, Fallunterscheidungen, reguläre Ausdrücke, Funktionen, Parameter, Auswertung von Rückgabewerten, FIFO-Dateien\n• Dienste und wichtige Tools: SSH, cron, grep, sed, md5sum, awk, inotifywait, apt (Debian)\n• Unix-Dateisysteme: Benutzer, Gruppen, Zugriffsrechte (symbolische und Oktalnotation), SUID- und GUIT-Bits, ACLs, Partitionierung, Formatierung, Einbinden (Mounten), Journaling, Image- und Swap-Dateien, Verschlüsselung (blockgerät- und verzeichnisbasiert), Zugriff auf fremde Dateisysteme\n• Prozesse unter Unix: Jobkontrolle, Vorder- und Hintergrund, Loslösen eines Jobs von der Shell, Prozessliste, Baumstruktur, Speicherbelegung, Linux-/proc-Dateisystem, Signale, Prozessgruppen und Sessions",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "esser",
+      "lehrende": [
+        "esser"
+      ],
+      "literatur": [
+        "kofler",
+        "esserdoelle"
+      ],
+      "platzierung": {
+        "semester": 6,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Systemintegration",
+        "position": 5
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Einführung Machine Learning",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden haben sich intensiv mit mathematischen Grundlagen der Statistik beschäftigt und können insbesondere die lineare Regression zur Regressionsanalyse erläutern und praktisch einsetzen. Sie kennen die grundlegenden Machine-Learning-Methoden zur Regression und Klassifikation und können diese im Gebiet der künstlichen Intelligenz einordnen. Für einfache Problemstellungen können sie geeignete Machine-Learning-Verfahren auswählen, Lösungsansätze entwickeln und diese mithilfe der Programmiersprache Python sowie entsprechender Bibliotheken umsetzen und evaluieren. Hierzu gehört auch, dass sie ein gutes Überblickswissen zur Verfügbarkeit von ML-Bibliotheken für Python erworben haben und abhängig von den Anforderungen begründet eine Auswahl der einzusetzenden Bibliotheken vornehmen können.",
+      "inhalte": "• Übersicht über das Themenfeld KI und Einordnung der Methoden des Machine Learnings\n• Python-Bibliotheken für numerisches Rechnen, Verarbeitung strukturierter Daten, Maschinelles Lernen und Visualisierung\n• Grundlagen der Statistik\n• Lineare Regression\n• Trainieren von Machine-Learning-Modellen\n• Binäre und multinomiale logistische Regression\n• Entscheidungsbäume\n• Neuronale Netzwerke",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Skriptsprachen (Python)",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "giefers",
+      "lehrende": [
+        "giefers"
+      ],
+      "literatur": [
+        "geron",
+        "raschka",
+        "frochte",
+        "rashid"
+      ],
+      "platzierung": {
+        "semester": 6,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Künstliche Intelligenz",
+        "position": 4
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Softwarequalität",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen verschiedene Verfahren zur Beurteilung und Sicherung der Qualität von Software und können bewerten, welche Verfahren in einem konkreten Fall effizient eingesetzt werden können. Sie können argumentieren, was aus Sicht der Qualitätssicherung beachtet werden muss, um ein Software-Entwicklungsprojekt erfolgreich durchzuführen, und welcher Testansatz unter gegebenen Randbedingungen am erfolgversprechendsten für ein Projekt ist. Sie kennen unterschiedliche Techniken und algorithmische Ansätze für die Planung von Qualitätssicherungs-maßnahmen und die Gestaltung, Ausführung und Auswertung von Tests. Das beinhaltet Funktions-, Performance- und Lasttests und auch den Einsatz von Testautomatisierungstools. Sie sind in der Lage, für verschiedene Arten von Software eine passende Art der Qualitätssicherung und die einzusetzenden Werkzeuge auszuwählen und zu nutzen.",
+      "inhalte": "• Qualität von Software\n• Testebenen und -stufen im Softwareentwicklungsprozess\n• Werkzeuge für Unit-Tests\n• Überdeckungsmaße\n• Mocking\n• Test von Nutzungsoberflächen\n• Performance- und Lasttests\n• Testautomatisierung\n• Organisation des QS-Prozesses in IT-Projekten",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Software Engineering",
+      "pruefungsform": "Portfolio\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "ISO 29119 und ISO 25000er-Reihe",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "dorka",
+      "lehrende": [
+        "dorka"
+      ],
+      "literatur": [
+        "hoffmann",
+        "spillner",
+        "linz",
+        "martin"
+      ],
+      "platzierung": {
+        "semester": 7,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Konferenzseminar",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 8,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden arbeiten sich selbständig anhand wissenschaftlicher Literatur in ein vorgeschlagenes oder nach Absprache frei gewähltes Thema aus einem von Semester zu Semester wechselnden Teilgebiet der Informatik ein, erstellen dazu eine schriftliche Ausarbeitung, bereiten einen Seminarvortrag vor und halten ihn. Sie stärken somit u.a. neben ihrer kommunikativen auch ihre Selbstkompetenz. Zu den hier zu erwerbenden Kompetenzen zählen die Literaturrecherche, korrektes Zitieren, die Fähigkeit auszuwählen, welche Aspekte in der Ausarbeitung und im Vortrag behandelt werden, zielgruppengerechtes Schreiben sowie der Umgang mit dem Textsatzsystem LaTeX bzw. Textverarbeitungsprogrammen und Literaturverwaltungsprogrammen. Das Seminar findet als „Konferenzseminar“ statt: Die Studierenden üben auch das Prozedere ein, das beim Einreichen einer wissenschaftlichen Arbeit bei einer Konferenz üblich ist: Unter anderem lernen sie, die Arbeiten anderer Personen im Review-Prozess zu beurteilen und Kritik und Verbesserungsempfehlungen auszusprechen sowie für die eigene Arbeit anzunehmen und umzusetzen. Im Bereich des zivilgesellschaftlichen Engagements (Bedeutung der Informatik für die Gesellschaft) diskutieren die Studierenden zu den bearbeiteten Forschungsthemen auch gesellschaftliche Risiken, die mit dem Einsatz bekannter und neuer Verfahren der Informatik verbunden sind.",
+      "inhalte": "• Wissenschaftliches Arbeiten, Zitieren, Plagiat\n• LaTeX-Grundlagen, Textverarbeitung und Literaturverwaltung\n• Abläufe einer wissenschaftlichen Konferenz\n• Aktuelle Themen der Informatik (mit wechselndem Themenschwerpunkt)\n• Chancen und Risiken der behandelten Technologien",
+      "lehrUndLernformen": "Seminar\nSelbststudium (Recherche und Lektüre wissenschaftlicher Literatur)\nPräsenzlehre als seminaristischer Unterricht",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Portfolio oder Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Lehrveranstaltungen: Auftaktveranstaltungen 4 h, Seminar 4 h",
+      "lehrveranstaltungen": [],
+      "modulbeauftragter": "dorka",
+      "lehrende": [
+        "dorka"
+      ],
+      "literatur": [
+        "balzertwiss"
+      ],
+      "platzierung": {
+        "semester": 7,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Java Enterprise Edition",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden erwerben fortgeschrittene Kenntnisse zur Erstellung professioneller Unternehmensanwendungen mit Java. Sie verstehen insbesondere, welche besonderen Anforderungen an Unternehmensanwendungen gestellt und wie diese mit Hilfe von gängigen Frameworks umgesetzt werden. Die Veranstaltung vermittelt wichtige Entwurfsmuster aus der Jakarta EE sowie Spring/Spring Boot-Spezifikation und geht auf bestimmte Aspekte, wie zum Beispiel die Datenhaltung über die Jakarta Persistence API (JPA), genauer ein. Darauf aufbauend werden REST-API und Mikroservice-Architekturen eingeführt und eine rudimentäre Umsetzung von Single-Page-Web-Anwendungen diskutiert. Teilnehmer*innen sollten am Ende dieser Veranstaltung mehrschichtige Unternehmensanwendungen (Präsentationsschicht, Serviceschicht, Logik und Datenhaltung) unter Verwendung aktueller Frameworks realisieren können.",
+      "inhalte": "• Aufbau von Unternehmensanwendungen\n• Einführung Spring und Spring Boot\n• Das MVC-Entwurfsmuster\n• Dependency Injection\n• Jakarta Persistence API\n• REST-APIs\n• Spring Security",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Grundlagen der Objektorientierten Programmierung, Webentwicklung Frontend, Datenbanken 1",
+      "pruefungsform": "Portfolio\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "arinir",
+      "lehrende": [
+        "arinir"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 7,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Anwendungsentwicklung",
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Microsoft-Betriebssysteme",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden sind in der Lage, Netzwerklösungen für kleine, mittelständische und große Unternehmen zu entwerfen. Sie können dazu geeignete Microsoft Server auswählen. Sie installieren oder aktualisieren Microsoft-Server und können diese als Datei- und Druck-Server einrichten. Zu den fortgeschrittenen administrativen Aufgaben, die die Studierenden erlernen, gehört das Konfigurieren von Microsoft-Servern als Domaincontroller sowie das Verwalten und Überwachen von Microsoft-Servern und das Absichern eines Netzwerks mit Microsoft-Servern. Die Aufgaben erledigen die Studierenden mit der Microsoft Management Console (MMC), mit deren Bedienung sie durch umfangreiche praktische Übungen vertraut werden.",
+      "inhalte": "• Installation von Microsoft-Servern, Umgang mit der MMC\n• Benutzerverwaltung, Computerverwaltung\n• DHCP, DNS\n• ADS, Gruppenrichtlinien\n• Internet- und Remote-Verbindungen\n• Lizenzverwaltung\n• Verwalten von Clientcomputern, Benutzer-Gruppen und Remote-Arbeitsplätzen\n• Datei- und Druckserver\n• Domaincontroller\n• Serversicherheit: Internetzugriff mittels NAT, Remotezugriff, VPN, Absichern von Datei-, Ordner- und Druckobjekten, Virenschutzmaßnahmen, Schutz vor Datenverlusten\n• Domain, Forest\n• Design einer Messaging-Infrastruktur\n• Exchange-Server verwalten und konfigurieren",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "esser",
+      "lehrende": [
+        "esser"
+      ],
+      "literatur": [
+        "zacker"
+      ],
+      "platzierung": {
+        "semester": 7,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Systemintegration",
+        "position": 4
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Deep Learning",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen die theoretischen Grundlagen künstlicher neuronaler Netze und verstehen, wie man künstliche neuronale Netze in der Praxis verwendet. Sie sind in der Lage, Aufgaben wie die Erkennung von Ziffern oder die Klassifikation von Bildern mithilfe von Deep-Learning Bibliotheken selbstständig zu lösen. Hierzu gehört auch die Fähigkeit, die passenden Methoden und Parameter auszuwählen und diese zu optimieren. Außerdem können die Studierenden die Güte von Modellen bewerten und unterschiedliche potenzielle Qualitätsprobleme benennen sowie deren Ursachen erläutern. In praktischen Übungen setzen die Studierenden u. a. die MNIST-Datenbank mit handgeschriebenen Ziffern und die ImageNet-Datenbank ein, um die Leistungsfähigkeit von Deep Learning nachvollziehen zu können. Dies ermöglicht es ihnen, begründet für oder gegen den Einsatz von Deep Learning in einem Softwareprojekt zu argumentieren.",
+      "inhalte": "• Deep Learning und Künstliche neuronale Netze (KNN)\n• Trainingsalgorithmen für KNN\n• Bewertungsverfahren für die Modellgüte\n• Spezielle Typen von KNN: Convolutional Neural Networks, Recurrent Neural Networks\n• Training von CNNs\n• Training von RNNs mit LSTM\n• Werkzeuge für Deep Learning\n• Praktische Beispiele: MNIST-Datensatz, ImageNet",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Machine Learning, Skriptsprachen (Python-Kenntnisse)",
+      "pruefungsform": "Semesterabschließende schriftliche Ausarbeitung\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": "im Verbund M.Sc.-Studiengang Angewandte Künstliche Intelligenz",
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "gawron",
+      "lehrende": [
+        "gawron"
+      ],
+      "literatur": [
+        "jpatterson",
+        "chollet",
+        "wartala"
+      ],
+      "platzierung": {
+        "semester": 7,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Künstliche Intelligenz",
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Projekt",
+      "credits": 10,
+      "workload": 250,
+      "kontaktzeit": 16,
+      "dauerSemester": 1,
+      "haeufigkeit": "JEDES_SEMESTER",
+      "lernergebnisse": "Die Studierenden sammeln Erfahrungen in der Anwendung von Kenntnissen aus dem vorangehenden Studium. Die Aufgabenstellung geht dabei deutlich über den Umfang von Praktikumsaufgaben hinaus und bereitet die Studierenden auf die Bachelorarbeit vor. Das Projekt wird in der Regel in einem Unternehmen durchgeführt. Die Studierenden vertiefen ihre Kompetenz im Bereich der Präsentationstechnik.",
+      "inhalte": "Die Themenauswahl soll sich an der gewählten Studienrichtung orientieren, also im Bereich Anwendungsentwicklung, Systemintegration oder Künstliche Intelligenz liegen. Die Themen legen die Dozenten unter Berücksichtigung der Vorschläge der Studierenden fest.",
+      "lehrUndLernformen": "Selbststudium und selbständige praktische Durchführung des Projektes. Im begleitenden Seminar halten die Studierenden mehreren Präsentationen zum Projektstatus.",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Projektarbeit (Vorträge zum Projektstatus und semesterbegleitende Ausarbeitung (siehe FPO).",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Studiensemester laut Modulblatt: ab 8. Semester\nLehrveranstaltungen: Seminar und Vor-Ort Betreuung",
+      "lehrveranstaltungen": [],
+      "modulbeauftragter": "klug",
+      "lehrende": [
+        "klug",
+        "ruebsam"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 8,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "3D-Grafikprogrammierung",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen den Aufbau der Rendering Pipeline. Sie verstehen die Notwendigkeit für homogene Koordinaten in der 3D-Grafikprogrammierung und sind in der Lage, die mathematischen Transformationen zur Überführung der Koordinaten einer 3D-Szene in die 2D-Bildschirmkoordinaten nachzuvollziehen und auch selbst durchzuführen. Sie kennen einige wesentliche Algorithmen zur Rasterung von Grafikprimitiven sowie die Vorteile des Einsatzes von Szenengraphen und kennen die grundlegenden Beleuchtungsmodelle. Sie können diese hinsichtlich ihrer Implementierungsweise, Vor- und Nachteilen unterscheiden. Die Studierenden beherrschen die Berechnung von Schatten in einer 3D-Szene und die Projektion von Texturen auf Geometrien. Sie können die theoretischen Grundlagen der 3D-Grafikprogrammierung unter Einsatz der OpenGL selbst anwenden.",
+      "inhalte": "• Homogene Koordinaten und lineare Abbildungen\n• Koordinatensysteme und Transformationen in der Rendering Pipeline\n• Algorithmen in der Rendering Pipeline, Szenengraphen\n• Beleuchtungsmodelle\n• Texturierung von Objekten\n• Schattenberechnung\n• Grundlagen der OpenGL",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Mathematik für Informatiker*innen 1, Mathematik für Informatiker*innen 2 oder die Mathematik vergleichbarer ingenieurswissenschaftlicher Studiengänge, Grundlagen Objektorientierte Programmierung",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "steins",
+      "lehrende": [
+        "steins"
+      ],
+      "literatur": [
+        "nischwitz",
+        "zeppenfeld",
+        "virag"
+      ],
+      "platzierung": {
+        "semester": 8,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Anwendungsentwicklung",
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Virtualisierung",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Den Studierenden sind die verschiedenen Konzepte der Virtualisierung bekannt, und sie können deren Einsatzgebiete sowie die jeweiligen Vor- und Nachteile benennen und damit anforderungsbasiert eine begründete Entscheidung für die passende Technologie treffen. Sie kennen die verschiedenen Systemkomponenten einer in Rechenzentren führenden Virtualisie-rungslösung und können diese einsetzen, um einfache virtuelle Infrastrukturen aufzubauen, und die Konzepte auf vergleichbare Frameworks anderer Hersteller übertragen. Softwareverteilung mit Hilfe der Containervirtualisierung haben die Studierenden im praktischen Betrieb erprobt, und sie können Vor- und Nachteile im Vergleich zu klassischen Virtualisierungstechniken erläutern.",
+      "inhalte": "• Motivation und Grundlagen der Virtualisierung\n• Hypervisor-Technologien\n• Server-Virtualisierung\n• Virtualisierung im Rechenzentrum\n• Hochverfügbarkeit und Fehlertoleranz\n• Hardwareunterstützung für Virtualisierung\n• Betriebssystem-Virtualisierung\n• Virtuelle Maschinen für Programmiersprachen",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "UNIX-artige Betriebssysteme",
+      "pruefungsform": "Mündliche Prüfung\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "giefers",
+      "lehrende": [
+        "giefers"
+      ],
+      "literatur": [
+        "smith",
+        "bugnion",
+        "goepel",
+        "vmware1",
+        "vmware2",
+        "vmware3",
+        "oeggl"
+      ],
+      "platzierung": {
+        "semester": 8,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Systemintegration",
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Natural Language Processing",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen die Grundlagen des Natural Language Processing (NLP) und die wichtigsten Anwendungsgebiete. Sie können mit großen Textkörpern umgehen, geeignete NLP-Tools auswählen und diese einsetzen. Sie sind in der Lage, NLP-Modelle zu erstellen und deren Resultate quantitativ zu analysieren, zu bewerten und zu interpretieren. Die Studierenden reflektieren die Mehrdeutigkeit und Ungenauigkeit von Text und haben ein Bewusstsein für die Grenzen der Möglichkeiten aktueller NLP-Verfahren (etwa beim Erkennen von Ironie oder rhetorischen Fragen).",
+      "inhalte": "Moderne Computersysteme verarbeiten zunehmend Daten in natürlicher Sprache, etwa\n• bei der Suche nach Texten im Internet,\n• in Dialogsysteme mit virtuellen Agenten,\n• bei der automatischen Übersetzung oder\n• bei der Informationsextraktion aus Nachrichtenmeldungen oder Beiträgen in sozialen Medien. In diesem Modul werden anhand von praktischen Beispielen ausgewählte aktuelle Themen des Natural Language Processing behandelt, insbesondere aus den Bereichen:\n• Textklassifikation,\n• Erkennung von Entitäten,\n• Chatbots,\n• Topic Modelling und\n• Word Embeddings",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Praktikum",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Machine Learning, Deep Learning, Modul Skriptsprachen (Python-Kenntnisse)",
+      "pruefungsform": "Kombinationsprüfung\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "gawron",
+      "lehrende": [
+        "gawron"
+      ],
+      "literatur": [
+        "kurdi",
+        "goldberg",
+        "bengfort"
+      ],
+      "platzierung": {
+        "semester": 8,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": "Künstliche Intelligenz",
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Bachelorseminar",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "JEDES_SEMESTER",
+      "lernergebnisse": "Die Studierenden erarbeiten selbständig ein (ingenieur-)wissenschaftliches Thema. Sie extrahieren die für die Bachelorarbeit relevanten Informationen und stellen sie dar. Sie transferieren die gewonnenen Erkenntnisse auf das konkrete Thema der Bachelorarbeit und wenden sie darauf an. Die Kompetenz zur Projektplanung und zur Projektsteuerung der Studierenden wird somit vertieft und praktisch erprobt, und das methodische Vorgehen wird reflektiert.",
+      "inhalte": "Ziel der Lehrveranstaltung ist es die Studierenden bei der strukturierten Durchführung ihrer Bachelorarbeit zu begleiten und zu unterstützen. Im Austausch mit anderen Bachelorstudierenden werden in den regelmäßigen Seminarveranstaltungen folgende Aspekte behandelt:\n• Themenfindung und ableiten der Forschungsfragen/Projektziele\n• Projektplanung und Zeitmanagement\n• Informationsbeschaffung / Recherche\n• Entwicklung des Lösungskonzeptes\n• Auswahl der Umsetzungsvariante\n• Umsetzung und Test\n• Schriftliche Ausarbeitung und Abschlusspräsentation",
+      "lehrUndLernformen": "Seminar",
+      "formaleVoraussetzungen": "mindestens 153 ECTS gemäß den Anlagen 1 und 2 der FPO, wovon mindestens 60 ECTS in den ersten drei Semestern erworben wurden",
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Portfolio\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Regelmäßige Teilnahme am Seminar",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Studiensemester laut Modulblatt: ab 9. Semester",
+      "lehrveranstaltungen": [
+        {
+          "art": "Selbststudium zum Thema der Bachelorarbeit",
+          "sws": 3,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1,
+          "gruppengroesse": 15
+        }
+      ],
+      "modulbeauftragter": "klug",
+      "lehrende": [
+        "klug",
+        "ruebsam"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 9,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 0
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Bachelorarbeit",
+      "credits": 12,
+      "workload": 300,
+      "kontaktzeit": 0,
+      "dauerSemester": 1,
+      "haeufigkeit": "JEDES_SEMESTER",
+      "lernergebnisse": "Die Kandidatin oder der Kandidat ist befähigt, innerhalb einer vorgegebenen Frist eine praxisorientierte Aufgabe aus dem Bereich der Anwendungsentwicklung, der Systemintegration oder der Künstlichen Intelligenz selbstständig mit den in der Anwendung erprobten wissenschaftlichen und fachpraktischen Methoden zu bearbeiten und in fachübergreifende Zusammenhänge zu stellen. Durch das erfolgreiche Erstellen der Abschlussarbeit demonstrieren sie die Kompetenzen, die im Laufe des Studiums erworben oder vertieft wurden.",
+      "inhalte": "Es soll ein in der Regel ein praxisorientiertes Problem aus dem Bereich der Anwendungsentwicklung, der Systemintegration oder der Künstlichen Intelligenz mit den im Studium erlernten wissenschaftlichen und fachpraktischen Methoden in begrenzter Zeit unter Anleitung eines erfahrenen Betreuers gelöst werden. Die Bachelorarbeit ist entweder eine eigenständige Ausarbeitung oder betrachtet ein bekanntes Thema unter neuen Aspekten.",
+      "lehrUndLernformen": "Eigenständige Literaturstudien, eigene experimentelle Arbeiten und Untersuchungen, persönliche Beratung durch den/die beteiligte/n Professor*in",
+      "formaleVoraussetzungen": "mindestens 153 ECTS gemäß den Anlagen 1 und 2 der BPO, wovon mindestens 60 ECTS aus den ersten drei Semestern sein müssen",
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Bachelorarbeit (schriftliche Ausarbeitung)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Bachelorarbeit",
+      "verwendung": null,
+      "sonstiges": "Studiensemester laut Modulblatt: ab 9. Semester\nModulbeauftragte*r und hauptamtlich Lehrende: Ein/e betreuender/r Professor*in der Fachhochschule Südwestfalen",
+      "lehrveranstaltungen": [],
+      "modulbeauftragter": null,
+      "lehrende": [],
+      "literatur": [],
+      "platzierung": {
+        "semester": 9,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 1
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Kolloquium",
+      "credits": 3,
+      "workload": 75,
+      "kontaktzeit": 1,
+      "dauerSemester": 1,
+      "haeufigkeit": "JEDES_SEMESTER",
+      "lernergebnisse": "Die Studierenden sind befähigt, die Ergebnisse der Bachelorarbeit, ihre fachlichen Grundlagen, ihre fachübergreifenden Zusammenhänge und ihre außerfachlichen Bezüge mündlich darzustellen und selbstständig zu begründen sowie ihre Bedeutung für die Praxis einzuschätzen.",
+      "inhalte": "Zunächst wird der Inhalt der Bachelorarbeit aus dem Bereich der Anwendungsentwicklung, System-integration oder Künstlichen Intelligenz im Rahmen eines Vortrages präsentiert. Anschließend sollen in einer Diskussion Fragen zum Vortrag und zur Bachelorarbeit beantwortet werden.",
+      "lehrUndLernformen": null,
+      "formaleVoraussetzungen": "• min. 153 ECTS in den Pflichtmodulen gemäß Anlage 1 (FPO)\n• min 12 ECTS in den Wahlpflichtmodulen gemäß Anlage 2 (FPO)\n• 12 ECTS in der Bachelorarbeit",
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "mündliche Prüfung",
+      "pruefungsvorleistung": "bestandene Bachelorarbeit",
+      "vergabeVoraussetzungen": "Bestehen der mündlichen Prüfung des Kolloquiums",
+      "verwendung": null,
+      "sonstiges": "Häufigkeit des Angebots laut Modulblatt: nach Bedarf\nDauer laut Modulblatt: –\nStudiensemester laut Modulblatt: ab 9. Sem.\nModulbeauftragte*r und hauptamtlich Lehrende: Ein/e betreuende/r Professor*in der Fachhochschule Südwestfalen",
+      "lehrveranstaltungen": [],
+      "modulbeauftragter": null,
+      "lehrende": [],
+      "literatur": [],
+      "platzierung": {
+        "semester": 9,
+        "art": "PFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Betriebswirtschaftslehre 1",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden erhalten die betriebswirtschaftlichen Grundkenntnisse, um im Fortgang  der weiteren Semester sowohl die Fertigkeit der Entwicklung eines Produktes/Dienstleistung als auch die Umsetzung eines Start-ups durch Ausarbeitung eines Businessplanes zu erlangen",
+      "inhalte": "• Firma, Betrieb, Mittelstand, Hidden champions\n• Ökonomisches Prinzip\n• Shareholder vs. Stakeholder Ansatz\n• Unternehmensführung\n• Unternehmenskultur\n• Corporate behavior\n• Unternehmensstrategie\n• Rechtsformwahl, Unternehmensverfassung\n• Standortwahl\n• Organisation als betriebliche Aufgabe\nDie Studierenden erhalten die Kompetenz, Unternehmen im wirtschaftlichen Kontext besser zu verstehen und Sachverhalte zu beurteilen.",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Seminar",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": "im B.Sc.-Studiengang Informatik",
+      "sonstiges": "Modulbeauftragte*r und hauptamtlich Lehrende: N.N.",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": null,
+      "lehrende": [],
+      "literatur": [
+        "jung",
+        "schierenbeck",
+        "thommen",
+        "woehe"
+      ],
+      "platzierung": {
+        "semester": 3,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Betriebswirtschaftslehre 2",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Studierenden vertiefen die Grundlagen der Betriebswirtschaftslehre in den Bereichen Personalwirtschaft, Produktion, Absatz (Marketing) und Finanzierung, entwickeln/wählen eine Geschäftsidee und machen erste Schritte bei der Konzeption des eigenen Business.",
+      "inhalte": "• Personalwirtschaft\n• Betriebswirtschaftlicher Blick auf das Thema Produktion\n• Absatz/Marketing Entwicklung einer Geschäftsidee\n• Investitionsplanung\n• Finanzierung\n• Erste Schritte im Rechnungswesen\n• Die Studierenden erhalten die Kompetenz, weitergehend beurteilen zu können „wie hängt alles zusammen“",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Seminar",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Modulbeauftragte*r und hauptamtlich Lehrende: N.N.",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": null,
+      "lehrende": [],
+      "literatur": [
+        "haberstock1",
+        "kloock",
+        "schierenbeck",
+        "schweitzer",
+        "thommen",
+        "woehe"
+      ],
+      "platzierung": {
+        "semester": 4,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Betriebswirtschaftslehre 3",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden lernen die Grundlagen des externen Rechnungswesens insbesondere in den Themenbereichen Bilanz und Gewinn und Verlustrechnung.\n• Vom Inventar zur Bilanz\n• Ertrag/Aufwand; Einzahlungen/Auszahlungen; Kosten/Erlöse\n• Wie hängt GuV und Bilanz zusammen?\n• Gestalterische Maßnahmen beim Jahresabschluß\n• Bewertungsfragen\n• Abschreibung\n• Bilanzanalyse\nDie Studierenden erhalten die Kompetenz, eine Planbilanz und Plan GuV für das erste Geschäftsjahr für ihr Start-up zu entwickeln sowie für das Folgejahr Die Studierenden erlernen darüber hinaus Grundlagen des internen Rechnungswesens, insbesondere in den Bereichen Kalkulation, Rentabilitätsrechnung und Liquiditätsrechnung.\n• Kostenfaktoren/ Kostenarten\n• Skaleneffekt\n• Mindestgewinnberechnung\nDie Studierenden erhalten die Kompetenz nunmehr einen kompletten Businessplan zu erstellen und dazu die Beurteilungsfähigkeit, ob das Gründungsvorhaben tragfähig ist, um den eigenen Lebensunterhalt zu decken. Sie erhalten Hilfestellung und Korrekturen, um zu einem ansprechenden Ergebnis zu kommen.",
+      "inhalte": "• Vertiefung der Istkostenrechnung auf Vollkostenbasis\n• weitere Kostenarten\n• weitere Verfahren der innerbetrieblichen Leistungsverrechnung\n• Deckungsbeitragsrechnung\n• Programmplanung ohne und mit Engpässen\n• Eigenfertigung und Fremdbezug\n• Wahl des optimalen Produktionsverfahrens\n• Plankostenrechnung\n• starre Plankostenrechnung\n• flexible Plankostenrechnung auf Voll- und Teilkostenbasis\n• Neue Instrumente des Kostenmanagements\n• Prozesskostenmanagement\n• Target Costing",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als Seminar",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Hausarbeit mit Fachvortrag\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": null,
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Modulbeauftragte*r und hauptamtlich Lehrende: N.N.",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": null,
+      "lehrende": [],
+      "literatur": [
+        "haberstock1",
+        "haberstock2",
+        "kilger",
+        "kloock",
+        "schierenbeck",
+        "schweitzer",
+        "thommen",
+        "woehe"
+      ],
+      "platzierung": {
+        "semester": 5,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": null,
+        "position": 2
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Datenschutz",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Der Kurs vermittelt den Studierenden rechtliche Kenntnisse in wesentlichen Bereichen des privaten Datenschutzes. Die Studierenden lernen, in der gesetzlich vorgeschriebenen Weise mit personenbezogenen Daten umzugehen. Gleichzeitig stellt das Modul für sie eine Einführung in die rechtliche Notwendigkeit von IT-Sicherheit dar. Im Bereich des zivilgesellschaftlichen Engagements (Bedeutung der Informatik für die Gesellschaft) sind die Studierenden für Fragen des Datenschutzes sensibilisiert.",
+      "inhalte": "• einschlägige Gesetze\nDSGVO, Bundesdatenschutzgesetz, aber auch Sondergesetze wie zum Beispiel das TDDDG und verwandte Gesetze\n• Grundzüge des Datenschutzes\nDefinitionen: (Verarbeitung, Personenbezug), Datensparsamkeit, Datenvermeidung\n• Übermittlung von Daten zwischen verschiedenen Stellen, Übermittlung von Daten ins Ausland, Umgang mit Daten im Internet\n• Erlaubnistatbestände der Datenerhebung, -verarbeitung und -nutzung (Art. 5 u.6 DSGVO); auch bei besonderen Kategorien (sensiblen Daten, Art. 9)\n• Datenschutz im Arbeitsverhältnis\n• Betriebliche*r Datenschutzbeauftragte*r\nBestellung, Aufgaben, Abberufung und Kündigung\n• Sanktionen: Anordnungen der Behörden, Schadensersatzansprüche, Bußgelder",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als seminaristischer Unterricht",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Studiensemester laut Modulblatt: 3./7. Semester",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": "goebel",
+      "lehrende": [
+        "goebel"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 3,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": null,
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "IT-Recht",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "SOMMERSEMESTER",
+      "lernergebnisse": "Die Veranstaltung gibt den Studierenden einen Überblick über die Rechte und Pflichten bei den vielfältigen Formen von Verträgen in der IT: Software- Überlassung, Lizenzverträge, EULA, Monitoring, Managed Service, Cloud Computing, usw. sowie bei der Betätigung im Internet, zum Beispiel in Bezug auf Urheberrechte oder Strafrecht. Die Studierenden kennen das in den Rechtswissenschaften übliche Vokabular und haben das Lesen, Verstehen und Formulieren von Vertragstexten geübt. Sie erfahren so, wo die besonderen Gefahren liegen und wie man sie vermeidet. Gleichzeitig erwerben sie dadurch die Kompetenz, die Gefahren von IT-Verträgen zu beurteilen und zu erkennen, wo weitere Beratung notwendig ist.",
+      "inhalte": "• Einführung in das Recht von EDV und Internet\n• typische Probleme beim Kauf von Hardware und Software\n• typische Probleme bei der Erstellung von SW und der Durchführung von Dienstleistungen\n• Allgemeine Geschäftsbedingungen: Vereinbarung und zulässige Inhalte\n• Das EDV-Projekt: typische Probleme und Fallen\n• Grundzüge des Urheberrechts: Lizenzen\n• EDV-Recht im Arbeitsverhältnis: Privatnutzung von E-Mail, Social Media, BYOD, Avatare im Arbeitsrecht\n• IT-Sicherheit: Anforderungen: Gesetze zur Cybersicherheit BSIG, IT-Sicherheitsgesetz 2.0, NIS-2 Haftung für fehlende IT-Sicherheit: Unternehmen, Geschäftsführung, Arbeitnehmer\n• Vertragsschluss im Internet\n• Typische Verträge im Internet: Versteigerung, Power-shopping u.a.\n• e-commerce: online-Handel und Verbraucherschutz\n• Haftung für Inhalte und Links im Internet: Access-und Contentprovider\n• Internet und Email am Arbeitsplatz\n• Grundzüge des Rechts der Domains\n• Datenschutz I: Grundzüge\n• Datenschutz II: Online-Dienste, Übermittlung ins Ausland\n• Strafrecht und Compliance: Computerstraftaten und Terrorbekämpfung",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als seminaristischer Unterricht",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Studiensemester laut Modulblatt: 4./8. Semester",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": "goebel",
+      "lehrende": [
+        "goebel"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 4,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": null,
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Big-Data, Cloud- und KI-Recht",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden entwickeln einen Überblick über die rechtlichen Regelungen für die Bereiche Cloud, Big Data und Künstliche Intelligenz des Rechts, u. a. bei Datenschutz, IT-Sicherheit, Vertragsrecht und Arbeitsrecht. Sie können mit den Begrifflichkeiten umgehen und Probleme identifizieren; sie erkennen, welche Fragen sie selbst eigenverantwortlich lösen können und ab wann sie rechtliche Beratung benötigen; in größeren Unternehmen sind sie kompetente Gesprächspartner für die firmeneigene Rechtsabteilung. Darüber hinaus wissen die Studierenden, welche Punkte bei der Abfassung von Verträgen zu berücksichtigen sind.",
+      "inhalte": "Cloud/Big-Data:\n• Grundlagen von Cloud-Diensten; Telekommunikationsrecht (TKG, TDDDG)\n• Datenschutz im Internet: e-PrivacyVO 2022 (Cookies, Online Behavioural Targeting, Facebook Custom Audience, Internet der Dinge)\n• Cloud- Verträge: Managed Service, Plattformen, Rechenzentrumsvertrag, Hosting, Housing Data-Mining:\n• Rechtmäßigkeit durch Anonymisierung, Pseudonymisierung, Einwilligung, Interessenabwägung.\n• Data-Warehousing\nKI:\n• Vertragsschluss\n- Vertragsschluss- von automatisiert bis autonom: Blockchain, EDI, Smart Contracts, pp.\n- Vertretungsrecht/Vollmachten\n- Verbraucherschutz\n• Haftung\n- vertragliche Haftung\n- Deliktische Haftung\n- Produkthaftung und Produzentenhaftung\n- Kausalität und Verantwortung bei Schäden durch KI\n- Entwurf einer Haftungsrichtlinie KI der EU\n- Pflichten beim Umgang mit KI:   Die KI- Verordnung der EU\n• KI im Gesellschaftsrecht\nKI als Geschäftsleiter\nOrganisationspflichten der Geschäftsleitung\n- Anforderungen durch Gesetze zur Cybersicherheit: BSI-G, IT-Sicherheitsgesetz 2.0, ...\n- Haftung von Unternehmen, Geschäftsführung und Arbeitnehmern; der Ermessensspielraum des Geschäftsleiters – Business Judgement Rule (BJR)\n• Datenschutz allgemein\n- Rechtfertigungsgrundlage\n- Rechtmäßiger Umgang mit personenbezogenen Daten\n- Automatisierte Einzelentscheidung/Profiling\n- Privacy by Design\n- Verarbeitung durch Auftragsverarbeiter\n• Data- Mining und Data- Warehousing\n- Rechtmäßigkeit durch Anonymisierung, Pseudonymisierung, Einwilligung, Interessenabwägung.\n• Datenschutz im Arbeitsrecht\n- Data-Mining durch KI\n-Chatbots beim Onboarding\n- Mitbestimmungsrechte des Betriebsrats\n- Betriebsvereinbarung zur Künstlichen Intelligenz\n- Haftung des Arbeitnehmers\n- Haftung des Arbeitgebers bei Schädigung durch KI\n• Diskriminierungsrecht\n- Diskriminierung durch Algorithmen/Chatbots-das Allgemeine Gleichbehandlungsgesetz (AGG)\n• Kartellrecht\n- Digital Markets Act\n- Digital Services Act\n- EU- Data Act\n• Urheberrecht\n- Schutzrechte:  Urheberrecht, Leistungsschutz und Datenbankschutz\n- Rechte an Algorithmen und ihren Weiterentwicklungen: wem gehört die KI?\n- Urheberpersönlichkeitsrecht: wem gehört das Ergebnis von KI?\n- Lizenzverträge über KI und deren Ergebnisse\n• KI im Strafrecht\n- Strafbarkeit Nutzers von KI- Weichenstellerfälle\n- Strafbarkeit des Programmierers bei Taten durch KI\n- Strafbarkeit des Herstellers bei Taten durch KI – Zurechnungszusammenhang\n- KI und Roboter als Hilfsmittel zur Begehung von Straftaten- z.B. Social Bots",
+      "lehrUndLernformen": "Selbststudium auf Grundlage von Lehrbriefen\nPräsenzlehre als seminaristischer Unterricht",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": "Datenschutz, IT-Recht",
+      "pruefungsform": "Klausur\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "Studienleistung – die genauen Modalitäten werden zu Semesterbeginn kommuniziert",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": null,
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Seminar",
+          "sws": 1.0,
+          "gruppengroesse": 30
+        }
+      ],
+      "modulbeauftragter": "goebel",
+      "lehrende": [
+        "goebel"
+      ],
+      "literatur": [],
+      "platzierung": {
+        "semester": 5,
+        "art": "WAHLPFLICHT",
+        "studienrichtung": null,
+        "position": 3
+      }
+    },
+    {
+      "kennnummer": null,
+      "titel": "Praktische Anwendungen von Algorithmen",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 45,
+      "dauerSemester": 1,
+      "haeufigkeit": "WINTERSEMESTER",
+      "lernergebnisse": "Die Studierenden kennen Strategien zur Lösung komplexer algorithmischer Probleme wie dynamische Programmierung oder die Greedy-Heuristik und können sie in der Praxis anwenden. Basis sind dabei konkrete Problemstellungen aus Wettbewerben wie etwa Google Hashcode.",
+      "inhalte": "Im Seminar erarbeiten die Studierenden in Dreier- oder Vierergruppen Lösungen zu Problemen aus vergangenen Wettbewerben zum Lösen algorithmischer Probleme, etwa Google Hashcode, und stellen ihre Lösungen und die verwendeten Strategien den anderen Studierenden vor. In ihren Gruppen nehmen die Studierenden an einem Wettbewerb wie Google Hashcode teil. Der konkrete Wettbewerb und der Termin wird den Studierenden zu Beginn des Moduls mitgeteilt. 4 Lehrformen Seminar",
+      "lehrUndLernformen": null,
+      "formaleVoraussetzungen": "keine",
+      "inhaltlicheVoraussetzungen": "Grundlagen der Informatik",
+      "pruefungsform": "Portfolio\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "keine",
+      "vergabeVoraussetzungen": "Bestandene Modulprüfung",
+      "verwendung": "in den Studiengängen Angewandte Informatik (M.Sc.) und Informatik (B.Sc.)",
+      "sonstiges": "Containermodul (Container Algorithmen); wählbar als Wahlpflichtmodul.",
+      "lehrveranstaltungen": [
+        {
+          "art": "Seminar / Blockveranstaltung",
+          "sws": 4,
+          "gruppengroesse": null
+        }
+      ],
+      "modulbeauftragter": "gawron",
+      "lehrende": [
+        "gawron"
+      ],
+      "literatur": [
+        "baka",
+        "esparza"
+      ],
+      "platzierung": null
+    },
+    {
+      "kennnummer": null,
+      "titel": "Rhetorik – Körpersprache erkennen und angemessen einsetzen",
+      "credits": 5,
+      "workload": 125,
+      "kontaktzeit": 18,
+      "dauerSemester": 1,
+      "haeufigkeit": "JEDES_SEMESTER",
+      "lernergebnisse": "Die Teilnehmenden lernen, sich in verschiedenen Situationen verbal und vor allem nonverbal klar und selbstbewusst auszudrücken. Zudem entwickeln sie die Fähigkeit, Körpersignale ihres Gegenübers wahrzunehmen und angemessen zu deuten. Sie setzen rhetorische Mittel selbstbewusst, reflektiert und zielgerichtet ein. Sie erläutern und hinterfragen kritisch anhand von Beispielen ihre Einstellungen, Fähigkeiten und Methoden im Umgang mit sich selbst und mit anderen Menschen, insbesondere im Team.",
+      "inhalte": "• Wirkungsmittel in der Rhetorik\n• Körpersprache erkennen und angemessen einsetzen\n• Wirkung auf andere\n• Eigen-und Fremdwahrnehmung\n• Entwickeln/festigen der eigenen rhetorischen Fähigkeiten",
+      "lehrUndLernformen": "Präsenzlehre als seminaristischer Unterricht mit starkem Übungsanteil und ggf. Video-Feedback",
+      "formaleVoraussetzungen": null,
+      "inhaltlicheVoraussetzungen": null,
+      "pruefungsform": "Portfolioprüfung oder Kombinationsprüfung\n(Bitte beachten Sie den Prüfungsplan.)",
+      "pruefungsvorleistung": "keine",
+      "vergabeVoraussetzungen": "bestandene Modulprüfung",
+      "verwendung": null,
+      "sonstiges": "Containermodul (Container Gesellschaftliche Themen); wählbar als Wahlpflichtmodul.\nHäufigkeit des Angebots laut Modulblatt: nach Bedarf",
+      "lehrveranstaltungen": [
+        {
+          "art": "Vorlesung",
+          "sws": 3.0,
+          "gruppengroesse": null
+        },
+        {
+          "art": "Praktikum",
+          "sws": 1.0,
+          "gruppengroesse": null
+        }
+      ],
+      "modulbeauftragter": "schoenenberg",
+      "lehrende": [
+        "schoenenberg"
+      ],
+      "literatur": [],
+      "platzierung": null
+    }
+  ]
+}

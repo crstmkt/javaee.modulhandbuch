@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: backend
+  datasource:
+    url: jdbc:h2:mem:modulhandbuch;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    locations: classpath:db/migration
+springdoc:
+  swagger-ui:
+    enabled: false
+  api-docs:
+    enabled: true
+modulhandbuch:
+  # Demodaten im H2-Entwicklungsbetrieb anlegen (aus im Profil postgres und in Tests)
+  demodaten: true

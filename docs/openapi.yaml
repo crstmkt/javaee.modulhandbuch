@@ -1,0 +1,884 @@
+openapi: 3.0.3
+info:
+  title: Modulhandbuch-Verwaltung API
+  version: 0.1.0
+  description: |
+    REST-API zu FA-01 bis FA-11 (Entwurf). FA-05 (Modulversionen) und FA-11 (PDF) sind optional.
+
+    Konventionen für react-admin:
+    - Jedes Objekt hat ein Feld `id`.
+    - Listen unterstützen `page` (ab 0), `size`, `sort` (`feld,asc|desc`) und Filter als
+      Query-Parameter. Die Gesamtzahl steht im Header `X-Total-Count`.
+    - Mehrere Objekte lassen sich mit `ids=1,2,3` in einem Aufruf laden (getMany).
+    - Fehler haben immer das Schema `Fehler`.
+servers:
+  - url: /api
+tags:
+  - name: Studiengaenge
+  - name: Modulhandbuecher
+  - name: Module
+  - name: Modulzuordnungen
+  - name: Dozenten
+  - name: Literatur
+
+paths:
+  /studiengaenge:
+    get:
+      tags: [Studiengaenge]
+      summary: Studiengänge auflisten (FA-01)
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Size'
+        - $ref: '#/components/parameters/Sort'
+        - $ref: '#/components/parameters/Ids'
+        - $ref: '#/components/parameters/Suche'
+      responses:
+        '200':
+          description: Seite mit Studiengängen
+          headers:
+            X-Total-Count: { $ref: '#/components/headers/TotalCount' }
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Studiengang' }
+    post:
+      tags: [Studiengaenge]
+      summary: Studiengang anlegen
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/StudiengangEingabe' }
+      responses:
+        '201':
+          description: Angelegt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Studiengang' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /studiengaenge/{id}:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Studiengaenge]
+      summary: Studiengang laden
+      responses:
+        '200':
+          description: Studiengang
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Studiengang' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    put:
+      tags: [Studiengaenge]
+      summary: Studiengang ändern
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/StudiengangEingabe' }
+      responses:
+        '200':
+          description: Geändert
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Studiengang' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+    delete:
+      tags: [Studiengaenge]
+      summary: Studiengang löschen (nicht, solange Modulhandbücher existieren)
+      responses:
+        '200':
+          description: Gelöscht, liefert den gelöschten Eintrag (react-admin)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Studiengang' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+
+  /modulhandbuecher:
+    get:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbücher auflisten (FA-02)
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Size'
+        - $ref: '#/components/parameters/Sort'
+        - $ref: '#/components/parameters/Ids'
+        - name: studiengangId
+          in: query
+          schema: { type: integer, format: int64 }
+        - name: status
+          in: query
+          schema: { $ref: '#/components/schemas/HandbuchStatus' }
+      responses:
+        '200':
+          description: Seite mit Modulhandbüchern
+          headers:
+            X-Total-Count: { $ref: '#/components/headers/TotalCount' }
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Modulhandbuch' }
+    post:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch anlegen
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ModulhandbuchEingabe' }
+      responses:
+        '201':
+          description: Angelegt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulhandbuch' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /modulhandbuecher/{id}:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch laden
+      responses:
+        '200':
+          description: Modulhandbuch
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulhandbuch' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    put:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch ändern
+      description: |
+        Ändert die Kopfdaten. Antwortet mit 409, wenn das Handbuch veröffentlicht ist, wenn
+        `anzahlSemester` verkleinert wird, obwohl höhere Semester belegt sind, oder wenn
+        `maxModuleProSemester` unter die aktuelle Belegung eines Semesters gesenkt wird.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ModulhandbuchEingabe' }
+      responses:
+        '200':
+          description: Geändert
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulhandbuch' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+    delete:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch mit allen Zuordnungen löschen
+      description: Ein veröffentlichtes Handbuch kann nicht gelöscht werden (409).
+      responses:
+        '200':
+          description: Gelöscht
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulhandbuch' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /modulhandbuecher/{id}/kopie:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    post:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch kopieren (FA-02)
+      description: |
+        Legt ein neues Handbuch mit neuen Zuordnungen an. Die Module werden nicht kopiert, nur
+        referenziert. Die Kopie hat den Status ENTWURF. Auch veröffentlichte Handbücher lassen sich
+        kopieren.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [version]
+              properties:
+                version:
+                  type: string
+                  example: FPO 2027
+      responses:
+        '201':
+          description: Kopie
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulhandbuch' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /modulhandbuecher/{id}/veroeffentlichung:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    post:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch veröffentlichen
+      description: |
+        Setzt den Status auf VEROEFFENTLICHT, nicht rückgängig. Danach sind Kopfdaten und
+        Zuordnungen nicht mehr änderbar und das Handbuch nicht löschbar. Antwortet mit 409, wenn
+        das Handbuch schon veröffentlicht ist oder keine Zuordnung hat.
+      responses:
+        '200':
+          description: Status ist jetzt VEROEFFENTLICHT
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulhandbuch' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /modulhandbuecher/{id}/studienverlaufsplan:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Modulhandbuecher]
+      summary: Studienverlaufsplan lesen (FA-06, FA-10)
+      description: Abgeleitete Ansicht, nach Semester gruppiert. Wird nicht gespeichert.
+      responses:
+        '200':
+          description: Verlaufsplan
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Studienverlaufsplan' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+  /modulhandbuecher/{id}/export:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Modulhandbuecher]
+      summary: Modulhandbuch exportieren (FA-06, FA-11)
+      description: |
+        Titelseite (Studiengang, Version, Prüfungsordnung, gültig ab), Studienverlaufsplan,
+        Modulblätter nach Semester. Auch für veröffentlichte Handbücher erlaubt.
+      parameters:
+        - name: format
+          in: query
+          description: pdf gehört zu FA-11 (optional). Solange FA-11 fehlt, antwortet die API mit 501.
+          schema:
+            type: string
+            enum: [docx, pdf]
+            default: docx
+      responses:
+        '200':
+          description: Datei zum Download
+          content:
+            application/vnd.openxmlformats-officedocument.wordprocessingml.document:
+              schema: { type: string, format: binary }
+            application/pdf:
+              schema: { type: string, format: binary }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '501': { $ref: '#/components/responses/NichtImplementiert' }
+
+  /module:
+    get:
+      tags: [Module]
+      summary: Module auflisten (FA-03)
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Size'
+        - $ref: '#/components/parameters/Sort'
+        - $ref: '#/components/parameters/Ids'
+        - $ref: '#/components/parameters/Suche'
+        - name: nichtInHandbuch
+          in: query
+          description: |
+            Nur Module, die in diesem Handbuch noch nicht zugeordnet sind. Das ist die Liste
+            rechts im Studienplaner (FA-10).
+          schema: { type: integer, format: int64 }
+      responses:
+        '200':
+          description: Seite mit Modulen
+          headers:
+            X-Total-Count: { $ref: '#/components/headers/TotalCount' }
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Modul' }
+    post:
+      tags: [Module]
+      summary: Modul anlegen
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ModulEingabe' }
+      responses:
+        '201':
+          description: Angelegt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modul' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /module/{id}:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Module]
+      summary: Modul laden
+      responses:
+        '200':
+          description: Modul
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modul' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    put:
+      tags: [Module]
+      summary: Modul ändern
+      description: Die Lehrveranstaltungen werden mit dem Modul zusammen ersetzt.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ModulEingabe' }
+      responses:
+        '200':
+          description: Geändert
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modul' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+    delete:
+      tags: [Module]
+      summary: Modul löschen (nicht, solange es einem Handbuch zugeordnet ist)
+      responses:
+        '200':
+          description: Gelöscht
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modul' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+
+  /modulzuordnungen:
+    get:
+      tags: [Modulzuordnungen]
+      summary: Zuordnungen auflisten (FA-04, FA-10)
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Size'
+        - $ref: '#/components/parameters/Sort'
+        - $ref: '#/components/parameters/Ids'
+        - name: handbuchId
+          in: query
+          schema: { type: integer, format: int64 }
+      responses:
+        '200':
+          description: Seite mit Zuordnungen
+          headers:
+            X-Total-Count: { $ref: '#/components/headers/TotalCount' }
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Modulzuordnung' }
+    post:
+      tags: [Modulzuordnungen]
+      summary: Modul in ein Semester ziehen
+      description: |
+        Alle Platzierungsregeln werden geprüft (Modul nur einmal je Handbuch, Semester im gültigen
+        Bereich, höchstens N Module je Semester). Eine verletzte Regel führt zu 409 mit Meldung.
+        In einem veröffentlichten Handbuch ist keine Zuordnung möglich (409).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ModulzuordnungEingabe' }
+      responses:
+        '201':
+          description: Angelegt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulzuordnung' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+  /modulzuordnungen/{id}:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Modulzuordnungen]
+      summary: Zuordnung laden
+      responses:
+        '200':
+          description: Zuordnung
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulzuordnung' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    put:
+      tags: [Modulzuordnungen]
+      summary: Zuordnung verschieben oder ändern
+      description: |
+        Semester, Position, Art und Studienrichtung ändern. Handbuch und Modul bleiben fest.
+        Die Platzierungsregeln werden erneut geprüft. In einem veröffentlichten Handbuch: 409.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ModulzuordnungEingabe' }
+      responses:
+        '200':
+          description: Geändert
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulzuordnung' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+    delete:
+      tags: [Modulzuordnungen]
+      summary: Zuordnung entfernen (Modul zurück in die Liste ziehen)
+      description: In einem veröffentlichten Handbuch nicht möglich (409).
+      responses:
+        '200':
+          description: Entfernt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Modulzuordnung' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+
+  /dozenten:
+    get:
+      tags: [Dozenten]
+      summary: Dozenten auflisten (FA-09)
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Size'
+        - $ref: '#/components/parameters/Sort'
+        - $ref: '#/components/parameters/Ids'
+        - $ref: '#/components/parameters/Suche'
+      responses:
+        '200':
+          description: Seite mit Dozenten
+          headers:
+            X-Total-Count: { $ref: '#/components/headers/TotalCount' }
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Dozent' }
+    post:
+      tags: [Dozenten]
+      summary: Dozent anlegen
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/DozentEingabe' }
+      responses:
+        '201':
+          description: Angelegt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Dozent' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+  /dozenten/{id}:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Dozenten]
+      summary: Dozent laden
+      responses:
+        '200':
+          description: Dozent
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Dozent' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    put:
+      tags: [Dozenten]
+      summary: Dozent ändern
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/DozentEingabe' }
+      responses:
+        '200':
+          description: Geändert
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Dozent' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    delete:
+      tags: [Dozenten]
+      summary: Dozent löschen (nicht, solange ein Modul ihn verwendet)
+      responses:
+        '200':
+          description: Gelöscht
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Dozent' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+
+  /literatur:
+    get:
+      tags: [Literatur]
+      summary: Literatur auflisten (FA-09)
+      parameters:
+        - $ref: '#/components/parameters/Page'
+        - $ref: '#/components/parameters/Size'
+        - $ref: '#/components/parameters/Sort'
+        - $ref: '#/components/parameters/Ids'
+        - $ref: '#/components/parameters/Suche'
+      responses:
+        '200':
+          description: Seite mit Literatur
+          headers:
+            X-Total-Count: { $ref: '#/components/headers/TotalCount' }
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: '#/components/schemas/Literatur' }
+    post:
+      tags: [Literatur]
+      summary: Literatur anlegen
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/LiteraturEingabe' }
+      responses:
+        '201':
+          description: Angelegt
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Literatur' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+  /literatur/{id}:
+    parameters:
+      - $ref: '#/components/parameters/Id'
+    get:
+      tags: [Literatur]
+      summary: Literatur laden
+      responses:
+        '200':
+          description: Literatur
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Literatur' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    put:
+      tags: [Literatur]
+      summary: Literatur ändern
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/LiteraturEingabe' }
+      responses:
+        '200':
+          description: Geändert
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Literatur' }
+        '400': { $ref: '#/components/responses/Ungueltig' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+    delete:
+      tags: [Literatur]
+      summary: Literatur löschen (nicht, solange ein Modul sie verwendet)
+      responses:
+        '200':
+          description: Gelöscht
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Literatur' }
+        '404': { $ref: '#/components/responses/NichtGefunden' }
+        '409': { $ref: '#/components/responses/Konflikt' }
+
+components:
+  headers:
+    TotalCount:
+      description: Gesamtzahl der Treffer ohne Paginierung
+      schema: { type: integer }
+
+  parameters:
+    Id:
+      name: id
+      in: path
+      required: true
+      schema: { type: integer, format: int64 }
+    Page:
+      name: page
+      in: query
+      description: Seitennummer, beginnt bei 0
+      schema: { type: integer, minimum: 0, default: 0 }
+    Size:
+      name: size
+      in: query
+      schema: { type: integer, minimum: 1, maximum: 200, default: 25 }
+    Sort:
+      name: sort
+      in: query
+      description: 'Format `feld,asc` oder `feld,desc`'
+      schema: { type: string, example: 'titel,asc' }
+    Ids:
+      name: ids
+      in: query
+      description: Kommagetrennte IDs, lädt mehrere Objekte in einem Aufruf (getMany)
+      schema:
+        type: array
+        items: { type: integer, format: int64 }
+      style: form
+      explode: false
+    Suche:
+      name: q
+      in: query
+      description: Freitextsuche
+      schema: { type: string }
+
+  responses:
+    Ungueltig:
+      description: Ungültige Eingabe
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Fehler' }
+    NichtGefunden:
+      description: Nicht gefunden
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Fehler' }
+    Konflikt:
+      description: |
+        Verstoß gegen eine Regel, zum Beispiel Eindeutigkeit, Verwendung, Platzierung oder
+        Änderung eines veröffentlichten Handbuchs
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Fehler' }
+    NichtImplementiert:
+      description: Funktion noch nicht umgesetzt, zum Beispiel `format=pdf` ohne FA-11
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Fehler' }
+
+  schemas:
+    Fehler:
+      type: object
+      required: [status, meldung]
+      properties:
+        status: { type: integer, example: 409 }
+        meldung:
+          type: string
+          example: In Semester 3 sind höchstens 6 Module erlaubt.
+        felder:
+          type: object
+          description: Fehlermeldungen je Feld bei 400
+          additionalProperties: { type: string }
+
+    HandbuchStatus:
+      type: string
+      enum: [ENTWURF, VEROEFFENTLICHT]
+    Art:
+      type: string
+      enum: [PFLICHT, WAHLPFLICHT]
+    Haeufigkeit:
+      type: string
+      enum: [WINTERSEMESTER, SOMMERSEMESTER, JEDES_SEMESTER]
+
+    StudiengangEingabe:
+      type: object
+      required: [name, abschluss, gesamtCredits]
+      properties:
+        name: { type: string, example: Angewandte Informatik }
+        abschluss: { type: string, example: Bachelor of Science }
+        gesamtCredits: { type: integer, minimum: 1, example: 180 }
+    Studiengang:
+      allOf:
+        - type: object
+          required: [id]
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+        - $ref: '#/components/schemas/StudiengangEingabe'
+
+    ModulhandbuchEingabe:
+      type: object
+      required: [studiengangId, version, anzahlSemester]
+      properties:
+        studiengangId: { type: integer, format: int64 }
+        version: { type: string, example: FPO 2026 }
+        pruefungsordnung: { type: string, example: FPO März 2026 }
+        gueltigAb: { type: string, format: date }
+        anzahlSemester: { type: integer, minimum: 1, example: 9 }
+        maxModuleProSemester:
+          type: integer
+          minimum: 1
+          default: 6
+          description: Beim Anlegen optional, Standard 6
+    Modulhandbuch:
+      allOf:
+        - type: object
+          required: [id, status]
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+            status: { $ref: '#/components/schemas/HandbuchStatus' }
+        - $ref: '#/components/schemas/ModulhandbuchEingabe'
+
+    LehrveranstaltungEingabe:
+      type: object
+      required: [art, sws]
+      properties:
+        art: { type: string, example: Vorlesung }
+        sws: { type: number, format: double, minimum: 0, example: 3 }
+        gruppengroesse: { type: integer, nullable: true, example: 30 }
+    Lehrveranstaltung:
+      allOf:
+        - type: object
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+        - $ref: '#/components/schemas/LehrveranstaltungEingabe'
+
+    ModulEingabe:
+      type: object
+      required: [titel, credits, workload, kontaktzeit, dauerSemester, haeufigkeit]
+      properties:
+        kennnummer:
+          type: string
+          nullable: true
+          description: Optional, bei Angabe eindeutig
+        titel:
+          type: string
+          description: Eindeutig
+          example: Mathematik für Informatiker 1
+        credits: { type: integer, minimum: 0, example: 5 }
+        workload: { type: integer, minimum: 0, description: Stunden, example: 125 }
+        kontaktzeit: { type: integer, minimum: 0, description: 'Stunden, am Modul (nicht je Lehrveranstaltung)', example: 18 }
+        dauerSemester: { type: integer, minimum: 1, example: 1 }
+        haeufigkeit: { $ref: '#/components/schemas/Haeufigkeit' }
+        lernergebnisse: { type: string }
+        inhalte: { type: string }
+        lehrUndLernformen: { type: string }
+        formaleVoraussetzungen: { type: string }
+        inhaltlicheVoraussetzungen: { type: string }
+        pruefungsform: { type: string }
+        pruefungsvorleistung: { type: string }
+        vergabeVoraussetzungen: { type: string }
+        verwendung: { type: string }
+        sonstiges: { type: string }
+        lehrveranstaltungen:
+          type: array
+          items: { $ref: '#/components/schemas/LehrveranstaltungEingabe' }
+        modulbeauftragterId:
+          type: integer
+          format: int64
+          nullable: true
+          description: Höchstens ein Modulbeauftragter
+        lehrendeIds:
+          type: array
+          items: { type: integer, format: int64 }
+        literaturIds:
+          type: array
+          items: { type: integer, format: int64 }
+    Modul:
+      allOf:
+        - type: object
+          required: [id, selbststudium]
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+            selbststudium:
+              type: integer
+              readOnly: true
+              description: Berechnet, workload minus kontaktzeit
+            lehrveranstaltungen:
+              type: array
+              items: { $ref: '#/components/schemas/Lehrveranstaltung' }
+        - $ref: '#/components/schemas/ModulEingabe'
+
+    ModulzuordnungEingabe:
+      type: object
+      required: [handbuchId, modulId, studiensemester, art]
+      properties:
+        handbuchId: { type: integer, format: int64 }
+        modulId: { type: integer, format: int64 }
+        studiensemester: { type: integer, minimum: 1, example: 1 }
+        art: { $ref: '#/components/schemas/Art' }
+        studienrichtung: { type: string, nullable: true, example: Künstliche Intelligenz }
+        position:
+          type: integer
+          minimum: 0
+          description: Reihenfolge im Semester, beginnt bei 0
+          default: 0
+    Modulzuordnung:
+      allOf:
+        - type: object
+          required: [id]
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+        - $ref: '#/components/schemas/ModulzuordnungEingabe'
+
+    Studienverlaufsplan:
+      type: object
+      required: [handbuchId, semester]
+      properties:
+        handbuchId: { type: integer, format: int64 }
+        semester:
+          type: array
+          items:
+            type: object
+            required: [studiensemester, module, creditsSumme]
+            properties:
+              studiensemester: { type: integer }
+              creditsSumme: { type: integer }
+              module:
+                type: array
+                items:
+                  type: object
+                  required: [zuordnungId, modulId, titel, credits, art, notengewicht]
+                  properties:
+                    zuordnungId: { type: integer, format: int64 }
+                    modulId: { type: integer, format: int64 }
+                    titel: { type: string }
+                    credits: { type: integer }
+                    art: { $ref: '#/components/schemas/Art' }
+                    studienrichtung: { type: string, nullable: true }
+                    notengewicht:
+                      type: number
+                      format: double
+                      description: Berechnet, credits geteilt durch gesamtCredits des Studiengangs
+
+    DozentEingabe:
+      type: object
+      required: [nachname]
+      properties:
+        titel: { type: string, example: Prof. Dr. }
+        vorname: { type: string }
+        nachname: { type: string }
+    Dozent:
+      allOf:
+        - type: object
+          required: [id]
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+        - $ref: '#/components/schemas/DozentEingabe'
+
+    LiteraturEingabe:
+      type: object
+      required: [autoren, titel]
+      properties:
+        autoren: { type: string, example: 'Papula, L.' }
+        titel: { type: string }
+        jahr: { type: integer, nullable: true, example: 2024 }
+        auflage: { type: string, nullable: true, example: '16., überarb. u. erw. Auflage' }
+        verlag: { type: string, nullable: true, example: Springer Fachmedien Wiesbaden }
+    Literatur:
+      allOf:
+        - type: object
+          required: [id]
+          properties:
+            id: { type: integer, format: int64, readOnly: true }
+        - $ref: '#/components/schemas/LiteraturEingabe'

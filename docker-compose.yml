@@ -1,0 +1,21 @@
+# PostgreSQL für das Profil "postgres" (siehe backend/src/main/resources/application-postgres.yaml).
+# Start: docker compose up -d
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: modulhandbuch
+      POSTGRES_USER: modulhandbuch
+      POSTGRES_PASSWORD: modulhandbuch
+    ports:
+      - "5432:5432"
+    volumes:
+      - modulhandbuch-daten:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U modulhandbuch -d modulhandbuch"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  modulhandbuch-daten:

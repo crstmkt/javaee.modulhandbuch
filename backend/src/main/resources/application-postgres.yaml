@@ -1,0 +1,9 @@
+# Produktion: PostgreSQL (Start lokal mit docker-compose.yml im Wurzelverzeichnis).
+# Aktivieren mit --spring.profiles.active=postgres; Zugangsdaten über Umgebungsvariablen überschreibbar.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/modulhandbuch}
+    username: ${DB_USER:modulhandbuch}
+    password: ${DB_PASSWORD:modulhandbuch}
+modulhandbuch:
+  demodaten: false

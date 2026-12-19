@@ -1,0 +1,5 @@
+# Schaltet die API-Dokumentation ab (/v3/api-docs und /api-docs), z. B. in Produktion:
+# --spring.profiles.active=postgres,ohne-api-doku
+springdoc:
+  api-docs:
+    enabled: false
