@@ -107,7 +107,7 @@ describe('dataProvider', () => {
   })
 
   it('studienverlaufsplan liest die abgeleitete Ansicht eines Handbuchs', async () => {
-    const plan = { handbuchId: 3, semester: [{ studiensemester: 1, creditsSumme: 0, module: [] }] }
+    const plan = { handbuchId: 3, semester: [{ studiensemester: 1, creditsSumme: 0, creditsAnrechenbar: 0, module: [] }] }
     const { fetchFn, dp } = setup(antwort(plan))
     expect(await dp.studienverlaufsplan(3)).toEqual(plan)
     expect(aufgerufeneUrl(fetchFn)).toBe('/api/modulhandbuecher/3/studienverlaufsplan')

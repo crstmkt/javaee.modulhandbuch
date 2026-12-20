@@ -62,11 +62,12 @@ einsetzen“ sind nicht platziert und stehen im Planer in der Liste. Der Datensa
      ziehen (Wahlpflichtmodul 1). Die Zuordnung wird sofort gespeichert.
    - Eine Karte in ein anderes Semester oder innerhalb des Semesters an eine andere Stelle ziehen.
    - Eine Karte zurück in die Liste ziehen: Die Zuordnung wird entfernt, das Modul bleibt erhalten.
-   - Eine Karte in Semester 4 ziehen (dort liegen schon 6 Module): Die Meldung „In Semester 4 sind
-     höchstens 6 Module erlaubt.“ erscheint und die Karte springt zurück.
    - An einer Karte Art und Studienrichtung ändern.
-   - Oben „Max. Module je Semester“ auf 5 setzen: abgelehnt, weil die Semester 4 bis 6 sechs Module
-     enthalten.
+   - Jede Semesterzeile zeigt die anrechenbaren Credits gegen das Maximum, etwa „15/30 CP“ in
+     Semester 4: Dort liegen 30 CP, von den vier Wahlpflichtmodulen zählt aber nur eines.
+   - Oben „Max. CP je Semester“ auf 15 setzen: Der Wert wird gespeichert, Semester 1, 2, 3, 6 und 9
+     (je 20 anrechenbare CP) werden als überfüllt hervorgehoben. „Veröffentlichen“ wird jetzt
+     abgelehnt, die Meldung nennt jedes überfüllte Semester. Danach das Maximum wieder auf 30 setzen.
 4. **Kopieren:** In der Bearbeitungsansicht „Kopieren“, neue Version „WS 2027/28“. Die Kopie ist ein
    Entwurf mit eigenen Zuordnungen auf dieselben Module.
 5. **Veröffentlichen:** „Veröffentlichen“ am Handbuch „WS 2026/27“. Danach lehnt die API Änderungen
@@ -117,7 +118,7 @@ classDiagram
         +LocalDate gueltigAb
         +Status status
         +int anzahlSemester
-        +int maxModuleProSemester
+        +int maxCreditsProSemester
     }
 
     class Modulzuordnung {
@@ -221,10 +222,10 @@ Service und Repository:
 
 Muster nach `docs/domain.md`: Layered Architecture, Repository, DTO und Mapper, Facade
 (`StudienplanerService`), Strategy (`Platzierungsregel` mit `SemesterImBereichRegel`,
-`ModulNurEinmalRegel`, `MaxModuleProSemesterRegel`), Builder, Template Method, Prototype
+`ModulNurEinmalRegel`), Builder, Template Method, Prototype
 (`Modulhandbuch.kopie`, `Modulzuordnung.kopieFuer`).
 
-Datenbank: Flyway-Migrationen `V1` bis `V7` in portablem SQL; H2 im PostgreSQL-Modus für
+Datenbank: Flyway-Migrationen `V1` bis `V8` in portablem SQL; H2 im PostgreSQL-Modus für
 Entwicklung und Tests, PostgreSQL im Profil `postgres`. Hibernate prüft das Schema nur
 (`ddl-auto: validate`).
 
@@ -286,14 +287,14 @@ Entscheidungen zu Widersprüchen und Lücken der Quelldokumente (siehe
 | 4 | `notengewicht` nur im Studienverlaufsplan; `selbststudium` im Modul-DTO |
 | 5 | `Literatur.jahr` optional |
 | 6 | Template Method gehört zum Kern, nur `PdfHandbuchExporter` ist optional |
-| 7 | `maxModuleProSemester` beim Anlegen optional, Standard 6 |
+| 7 | `maxCreditsProSemester` beim Anlegen optional, Standard 30; anrechenbar sind Pflichtmodule plus das größte Wahlpflichtmodul (ersetzt die frühere Höchstzahl an Modulen je Semester) |
 | 8 | Titelseite: Studiengang, Version, Prüfungsordnung, gültig ab |
 | 9 | Konfiguration in `application.yaml` |
 | 10 | Endpunkte im `ModulzuordnungController`, Logik im `StudienplanerService` |
 | 11 | FA-07 und FA-08 gelten für FA-01 bis FA-04, FA-06, FA-09, FA-10 |
 | L1 | Veröffentlichtes Handbuch nicht änderbar und nicht löschbar (409); Kopieren und Export erlaubt |
 | L2 | `format=pdf` liefert 501, solange FA-11 fehlt |
-| L3 | Maximum oder Semesteranzahl unter die Belegung senken: 409 |
+| L3 | Semesteranzahl unter die Belegung senken: 409; Credit-Maximum frei senkbar, überfüllte Semester verhindern erst das Veröffentlichen (409) |
 
 Entscheidungen während der Umsetzung:
 

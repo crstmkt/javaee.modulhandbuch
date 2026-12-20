@@ -23,7 +23,7 @@ classDiagram
         +LocalDate gueltigAb
         +Status status
         +int anzahlSemester
-        +int maxModuleProSemester
+        +int maxCreditsProSemester
     }
 
     class Modulzuordnung {
@@ -115,10 +115,10 @@ classDiagram
 | `Modul.titel` eindeutig, `Modul.kennnummer` optional und bei Angabe eindeutig | FA-03 |
 | Pro Handbuch höchstens eine Zuordnung je Modul | FA-04 |
 | `studiensemester` zwischen 1 und `Modulhandbuch.anzahlSemester` | FA-04 |
-| Zuordnungen je Handbuch und Semester höchstens `maxModuleProSemester` (beim Anlegen optional, Standard 6) | FA-10 |
-| `anzahlSemester` und `maxModuleProSemester` nicht unter die aktuelle Belegung senkbar | FA-02, FA-10 |
+| Je Semester höchstens `maxCreditsProSemester` anrechenbare Credits (beim Anlegen optional, Standard 30); im Entwurf darf ein Semester überfüllt werden, geprüft wird beim Veröffentlichen | FA-02, FA-10 |
+| `anzahlSemester` nicht unter das höchste belegte Semester senkbar; `maxCreditsProSemester` frei änderbar | FA-02, FA-10 |
 | Veröffentlichtes Handbuch: Kopfdaten und Zuordnungen nicht änderbar, nicht löschbar; Kopieren und Exportieren erlaubt | FA-02 |
-| Veröffentlichen nur aus ENTWURF und nur mit mindestens einer Zuordnung | FA-02 |
+| Veröffentlichen nur aus ENTWURF, nur mit mindestens einer Zuordnung und ohne überfülltes Semester | FA-02 |
 | `position` ordnet die Karten innerhalb eines Semesters | FA-10 |
 | Studiengang mit Handbüchern, Modul mit Zuordnungen, Dozent oder Literatur in Verwendung: nicht löschbar | FA-01, FA-03, FA-09 |
 
@@ -128,6 +128,7 @@ classDiagram
 |---|---|
 | Selbststudium | `workload - kontaktzeit` |
 | Notengewicht | `credits / Studiengang.gesamtCredits`, berechnet im Studienverlaufsplan (nicht am Modul) |
+| Anrechenbare Credits eines Semesters | Summe der PFLICHT-Module plus das größte WAHLPFLICHT-Modul, weil ein Student je Semester höchstens ein Wahlpflichtfach belegt (`Semesterlast`) |
 | Studienverlaufsplan | Zuordnungen eines Handbuchs, gruppiert nach `studiensemester` (und optional `studienrichtung`) |
 
 `workload` und `kontaktzeit` (Stunden) werden am Modul gespeichert, nicht an der Lehrveranstaltung,
@@ -169,7 +170,6 @@ classDiagram
         <<interface>>
         +pruefe(Modulhandbuch, Platzierung)
     }
-    class MaxModuleProSemesterRegel
     class ModulNurEinmalRegel
     class SemesterImBereichRegel
     class HandbuchExporter {
@@ -207,7 +207,6 @@ classDiagram
     ModulhandbuchController --> ModulhandbuchService
     ModulhandbuchController --> ExportService
     StudienplanerService --> Platzierungsregel : prüft alle
-    Platzierungsregel <|.. MaxModuleProSemesterRegel
     Platzierungsregel <|.. ModulNurEinmalRegel
     Platzierungsregel <|.. SemesterImBereichRegel
     StudienplanerService --> ModulzuordnungRepository
@@ -227,7 +226,7 @@ classDiagram
 | Repository | `*Repository` (Spring Data JPA) | Datenzugriff hinter Interfaces |
 | DTO + Mapper | `ModulMapper` (z. B. MapStruct) | Keine Entities im API, berechnetes `selbststudium` im Modul-DTO; `notengewicht` nur im Studienverlaufsplan |
 | Facade | `StudienplanerService` | Eine Schnittstelle für den Planer, Regeln und Repositories bleiben verborgen. Die Endpunkte liegen im `ModulzuordnungController`, einen eigenen `StudienplanerController` gibt es nicht. |
-| Strategy | `Platzierungsregel` und ihre Implementierungen | Jede Regel aus FA-04 und FA-10 einzeln testbar, neue Regeln ohne Umbau |
+| Strategy | `Platzierungsregel` und ihre Implementierungen | Jede Platzierungsregel aus FA-04 einzeln testbar, neue Regeln ohne Umbau |
 | Builder | `HandbuchDokumentBuilder` | Word-Dokument (Apache POI) schrittweise aufbauen, FA-06. Wird vom `WordHandbuchExporter` verwendet. |
 | Template Method | `HandbuchExporter`, `WordHandbuchExporter` (Kern, FA-06); `PdfHandbuchExporter` optional (FA-11) | `exportiere` legt den Ablauf fest (Titelseite, Verlaufsplan, Modulblätter nach Semester, Abschluss), die Unterklassen liefern nur die Ausgabe je Format. Word und PDF teilen sich so den Ablauf. |
 | Prototype (tiefe Kopie) | `ModulhandbuchService.kopiere` | Zuordnungen werden neu angelegt, Module nur referenziert (FA-02) |

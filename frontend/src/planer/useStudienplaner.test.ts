@@ -107,9 +107,9 @@ describe('useStudienplaner', () => {
     }))
   })
 
-  it('Semesteranzahl und Maximum: PUT /modulhandbuecher/{id} und Raster neu laden', async () => {
+  it('Semesteranzahl und Credit-Maximum: PUT /modulhandbuecher/{id} und Raster neu laden', async () => {
     const { dp, hook } = await setup()
-    await act(() => hook.result.current.aendereRaster(4, 3))
+    await act(() => hook.result.current.aendereRaster(4, 25))
     expect(dp.update).toHaveBeenCalledWith('modulhandbuecher', expect.objectContaining({
       id: 1,
       data: {
@@ -118,17 +118,17 @@ describe('useStudienplaner', () => {
         pruefungsordnung: 'FPO März 2026',
         gueltigAb: '2026-10-01',
         anzahlSemester: 4,
-        maxModuleProSemester: 3,
+        maxCreditsProSemester: 25,
       },
     }))
     expect(dp.studienverlaufsplan).toHaveBeenCalled()
   })
 
-  it('409 beim Senken unter die Belegung wird angezeigt', async () => {
+  it('409 beim Senken der Semesteranzahl unter die Belegung wird angezeigt', async () => {
     const { dp, hook } = await setup()
-    dp.update.mockRejectedValueOnce(new HttpError('Ein Semester enthält bereits 2 Module; das Maximum kann nicht auf 1 gesenkt werden.', 409, {}))
-    await act(() => hook.result.current.aendereRaster(3, 1))
+    dp.update.mockRejectedValueOnce(new HttpError('Semester 2 ist belegt; die Anzahl der Semester kann nicht auf 1 gesenkt werden.', 409, {}))
+    await act(() => hook.result.current.aendereRaster(1, 30))
     expect(hook.result.current.meldung).toMatch(/kann nicht auf 1 gesenkt/)
-    expect(hook.result.current.handbuch?.maxModuleProSemester).toBe(2)
+    expect(hook.result.current.handbuch?.anzahlSemester).toBe(3)
   })
 })

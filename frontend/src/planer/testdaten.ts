@@ -15,9 +15,9 @@ export const karte = (zuordnungId: number, modulId: number, titel: string, credi
 export const plan = (): Studienverlaufsplan => ({
   handbuchId: 1,
   semester: [
-    { studiensemester: 1, creditsSumme: 10, module: [karte(10, 1, 'Mathematik 1'), karte(11, 2, 'Programmierung 1')] },
-    { studiensemester: 2, creditsSumme: 5, module: [karte(12, 3, 'Datenbanken')] },
-    { studiensemester: 3, creditsSumme: 0, module: [] },
+    { studiensemester: 1, creditsSumme: 10, creditsAnrechenbar: 10, module: [karte(10, 1, 'Mathematik 1'), karte(11, 2, 'Programmierung 1')] },
+    { studiensemester: 2, creditsSumme: 5, creditsAnrechenbar: 5, module: [karte(12, 3, 'Datenbanken')] },
+    { studiensemester: 3, creditsSumme: 0, creditsAnrechenbar: 0, module: [] },
   ],
 })
 
@@ -34,7 +34,7 @@ export const handbuch = {
   gueltigAb: '2026-10-01',
   status: 'ENTWURF' as const,
   anzahlSemester: 3,
-  maxModuleProSemester: 2,
+  maxCreditsProSemester: 30,
 }
 
 /** Gemockter Data-Provider mit Handbuch, Plan und freien Modulen. */

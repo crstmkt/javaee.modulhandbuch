@@ -11,7 +11,7 @@ export interface Handbuch extends RaRecord {
   gueltigAb?: string | null
   status: 'ENTWURF' | 'VEROEFFENTLICHT'
   anzahlSemester: number
-  maxModuleProSemester: number
+  maxCreditsProSemester: number
 }
 
 const meldungAus = (fehler: unknown) =>
@@ -132,8 +132,8 @@ export function useStudienplaner(handbuchId: number, dp: ModulhandbuchDataProvid
     await lade().catch((e) => setMeldung(meldungAus(e)))
   }
 
-  /** Semesteranzahl und Maximum des Handbuchs ändern; 409 beim Senken unter die Belegung wird angezeigt. */
-  async function aendereRaster(anzahlSemester: number, maxModuleProSemester: number) {
+  /** Semesteranzahl und Credit-Maximum des Handbuchs ändern; 409 beim Senken der Semesteranzahl wird angezeigt. */
+  async function aendereRaster(anzahlSemester: number, maxCreditsProSemester: number) {
     if (!handbuch) return
     setMeldung(null)
     try {
@@ -143,7 +143,7 @@ export function useStudienplaner(handbuchId: number, dp: ModulhandbuchDataProvid
         pruefungsordnung: handbuch.pruefungsordnung ?? null,
         gueltigAb: handbuch.gueltigAb ?? null,
         anzahlSemester,
-        maxModuleProSemester,
+        maxCreditsProSemester,
       }
       await dp.update('modulhandbuecher', { id: handbuchId, data: eingabe, previousData: handbuch })
     } catch (e) {

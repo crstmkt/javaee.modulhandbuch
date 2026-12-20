@@ -49,8 +49,8 @@ legt das Muster für alle weiteren fest.
 
 ### 6. Zuordnungen und Platzierungsregeln (FA-04, Backend von FA-10)
 - [ ] Entity `Modulzuordnung`, Unique auf (Handbuch, Modul)
-- [ ] Schnittstelle `Platzierungsregel` und drei Regeln: Modul nur einmal, Semester im Bereich,
-      höchstens N Module je Semester
+- [ ] Schnittstelle `Platzierungsregel` und zwei Regeln: Modul nur einmal, Semester im Bereich
+      (das Credit-Maximum je Semester ist keine Platzierungsregel, siehe Schritt 8)
 - [ ] `StudienplanerService` als Facade, Regeln als Beans injiziert
 - [ ] Endpunkte: Zuordnungen, `GET /module?nichtInHandbuch=`, Studienverlaufsplan
 - [ ] Löschschutz für Module mit Zuordnung aus Schritt 4 aktivieren
@@ -66,11 +66,13 @@ Fertig, wenn: Der Planer funktioniert vollständig über das API, auch ohne Ober
 - [ ] Drag-and-drop mit dnd-kit: ablegen, verschieben, zurück in die Liste
 - [ ] Anzeige der Fehlermeldung bei 409, Karte springt zurück
 - [ ] Art (Pflicht, Wahlpflicht) und Studienrichtung an der Karte bearbeiten
-- [ ] Anzahl der Semester und Maximum je Semester einstellbar
+- [ ] Anzahl der Semester und Credit-Maximum je Semester einstellbar; je Semester anrechenbare
+      Credits gegen das Maximum anzeigen, überfüllte Semester hervorheben
 
 ### 8. Kopieren und Veröffentlichen (FA-02)
 - [ ] `POST .../kopie`: neues Handbuch, neue Zuordnungen, Module nur referenziert
-- [ ] `POST .../veroeffentlichung`: Status wechselt, nicht rückgängig
+- [ ] `POST .../veroeffentlichung`: Status wechselt, nicht rückgängig; 409, wenn ein Semester mehr
+      anrechenbare Credits (Pflicht plus größtes Wahlpflichtmodul) als das Maximum hat
 - [ ] react-admin: Buttons an der Handbuchansicht
 - [ ] Tests: Kopie ändert das Original nicht, Version in Kopie eindeutig
 

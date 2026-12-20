@@ -158,9 +158,9 @@ paths:
       tags: [Modulhandbuecher]
       summary: Modulhandbuch ändern
       description: |
-        Ändert die Kopfdaten. Antwortet mit 409, wenn das Handbuch veröffentlicht ist, wenn
-        `anzahlSemester` verkleinert wird, obwohl höhere Semester belegt sind, oder wenn
-        `maxModuleProSemester` unter die aktuelle Belegung eines Semesters gesenkt wird.
+        Ändert die Kopfdaten. Antwortet mit 409, wenn das Handbuch veröffentlicht ist oder wenn
+        `anzahlSemester` verkleinert wird, obwohl höhere Semester belegt sind. `maxCreditsProSemester`
+        darf auch unter die aktuelle Belegung gesenkt werden.
       requestBody:
         required: true
         content:
@@ -225,7 +225,9 @@ paths:
       description: |
         Setzt den Status auf VEROEFFENTLICHT, nicht rückgängig. Danach sind Kopfdaten und
         Zuordnungen nicht mehr änderbar und das Handbuch nicht löschbar. Antwortet mit 409, wenn
-        das Handbuch schon veröffentlicht ist oder keine Zuordnung hat.
+        das Handbuch schon veröffentlicht ist, keine Zuordnung hat oder ein Semester mehr
+        anrechenbare Credits (Pflichtmodule plus größtes Wahlpflichtmodul) als
+        `maxCreditsProSemester` hat; die Meldung nennt dann jedes überfüllte Semester.
       responses:
         '200':
           description: Status ist jetzt VEROEFFENTLICHT
@@ -715,11 +717,13 @@ components:
         pruefungsordnung: { type: string, example: FPO März 2026 }
         gueltigAb: { type: string, format: date }
         anzahlSemester: { type: integer, minimum: 1, example: 9 }
-        maxModuleProSemester:
+        maxCreditsProSemester:
           type: integer
           minimum: 1
-          default: 6
-          description: Beim Anlegen optional, Standard 6
+          default: 30
+          description: |
+            Höchstens anrechenbare Credits je Semester (Pflichtmodule plus größtes Wahlpflichtmodul).
+            Beim Anlegen optional, Standard 30. Wird erst beim Veröffentlichen geprüft.
     Modulhandbuch:
       allOf:
         - type: object
@@ -830,10 +834,17 @@ components:
           type: array
           items:
             type: object
-            required: [studiensemester, module, creditsSumme]
+            required: [studiensemester, module, creditsSumme, creditsAnrechenbar]
             properties:
               studiensemester: { type: integer }
-              creditsSumme: { type: integer }
+              creditsSumme:
+                type: integer
+                description: Summe der Credits aller Module des Semesters
+              creditsAnrechenbar:
+                type: integer
+                description: |
+                  Berechnet, Credits aller Pflichtmodule plus das größte Wahlpflichtmodul
+                  (ein Student belegt je Semester höchstens ein Wahlpflichtfach)
               module:
                 type: array
                 items:

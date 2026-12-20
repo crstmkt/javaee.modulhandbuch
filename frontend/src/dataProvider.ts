@@ -43,7 +43,8 @@ export interface PlanEintrag {
 
 export interface Studienverlaufsplan {
   handbuchId: number
-  semester: { studiensemester: number; creditsSumme: number; module: PlanEintrag[] }[]
+  /** creditsAnrechenbar: Pflichtmodule plus größtes Wahlpflichtmodul (FA-10). */
+  semester: { studiensemester: number; creditsSumme: number; creditsAnrechenbar: number; module: PlanEintrag[] }[]
 }
 
 /** Data-Provider mit der zusätzlichen Leseoperation für den Studienplaner. */

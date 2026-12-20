@@ -88,9 +88,20 @@ function Karte({ karte, onAendern }: { karte: PlanEintrag; onAendern: (art: Art,
   )
 }
 
-function SemesterZeile({ semester, creditsSumme, max, children }: { semester: number; creditsSumme: number; max: number; children: ReactNode[] }) {
+function SemesterZeile({
+  semester,
+  creditsAnrechenbar,
+  max,
+  children,
+}: {
+  semester: number
+  creditsAnrechenbar: number
+  max: number
+  children: ReactNode[]
+}) {
   const { setNodeRef, isOver } = useDroppable({ id: semesterDropId(semester) })
-  const voll = children.length >= max
+  // Überfüllen ist erlaubt; geprüft wird erst beim Veröffentlichen (FA-10)
+  const ueberfuellt = creditsAnrechenbar > max
   return (
     <Paper
       ref={setNodeRef}
@@ -99,8 +110,12 @@ function SemesterZeile({ semester, creditsSumme, max, children }: { semester: nu
     >
       <Stack direction="row" spacing={1} sx={{ alignItems: 'center', mb: 1 }}>
         <Typography variant="subtitle2">Semester {semester}</Typography>
-        <Chip size="small" label={`${creditsSumme} CP`} />
-        <Chip size="small" color={voll ? 'warning' : 'default'} label={`${children.length}/${max} Module`} />
+        <Chip
+          size="small"
+          color={ueberfuellt ? 'warning' : 'default'}
+          label={`${creditsAnrechenbar}/${max} CP`}
+          title="Anrechenbare Credits: Pflichtmodule plus größtes Wahlpflichtmodul"
+        />
       </Stack>
       <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
         {children}
@@ -161,7 +176,7 @@ function RasterEinstellungen({
   return (
     <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
       <TextField size="small" type="number" label="Semester" value={anzahl} onChange={(e) => setAnzahl(e.target.value)} sx={{ width: 110 }} />
-      <TextField size="small" type="number" label="Max. Module je Semester" value={maximum} onChange={(e) => setMaximum(e.target.value)} sx={{ width: 190 }} />
+      <TextField size="small" type="number" label="Max. CP je Semester" value={maximum} onChange={(e) => setMaximum(e.target.value)} sx={{ width: 190 }} />
       <Button variant="outlined" onClick={() => onUebernehmen(Number(anzahl), Number(maximum))}>
         Übernehmen
       </Button>
@@ -190,9 +205,9 @@ export function Studienplaner() {
           {handbuch.status === 'VEROEFFENTLICHT' && <Chip color="info" label="Veröffentlicht – nicht änderbar" />}
           <Box sx={{ flex: 1 }} />
           <RasterEinstellungen
-            key={`${handbuch.anzahlSemester}-${handbuch.maxModuleProSemester}`}
+            key={`${handbuch.anzahlSemester}-${handbuch.maxCreditsProSemester}`}
             anzahlSemester={handbuch.anzahlSemester}
-            max={handbuch.maxModuleProSemester}
+            max={handbuch.maxCreditsProSemester}
             onUebernehmen={planer.aendereRaster}
           />
         </Stack>
@@ -208,7 +223,7 @@ export function Studienplaner() {
           <Stack direction="row" spacing={2} sx={{ alignItems: 'flex-start' }}>
             <Box sx={{ flex: 1, minWidth: 0 }}>
               {plan.semester.map((s) => (
-                <SemesterZeile key={s.studiensemester} semester={s.studiensemester} creditsSumme={s.creditsSumme} max={handbuch.maxModuleProSemester}>
+                <SemesterZeile key={s.studiensemester} semester={s.studiensemester} creditsAnrechenbar={s.creditsAnrechenbar} max={handbuch.maxCreditsProSemester}>
                   {s.module.map((k) => (
                     <Karte key={k.zuordnungId} karte={k} onAendern={(art, richtung) => planer.aendereKarte(k, art, richtung)} />
                   ))}

@@ -26,11 +26,13 @@ inklusive Word-Export mit Modulliste und Studienverlaufsplan.
 - Ein neues Handbuch kann als Kopie eines vorhandenen angelegt werden.
   Änderungen an der Kopie lassen das Original unverändert. Die Kopie hat den Status ENTWURF.
 - Veröffentlichen setzt den Status auf VERÖFFENTLICHT und ist nicht rückgängig zu machen.
-  Es wird abgelehnt, wenn das Handbuch schon veröffentlicht ist oder keine Zuordnung hat.
+  Es wird abgelehnt, wenn das Handbuch schon veröffentlicht ist, keine Zuordnung hat oder ein
+  Semester mehr anrechenbare Credits hat als das Credit-Maximum je Semester (FA-10); die Meldung
+  nennt jedes überfüllte Semester.
 - Ein veröffentlichtes Handbuch lässt sich nicht mehr ändern, weder Kopfdaten noch
   Zuordnungen, und nicht löschen. Kopieren und Exportieren bleiben erlaubt.
-- Die Anzahl der Semester und die Höchstzahl der Module je Semester (FA-10) lassen sich
-  nicht unter die aktuelle Belegung senken.
+- Die Anzahl der Semester lässt sich nicht unter das höchste belegte Semester senken. Das
+  Credit-Maximum je Semester (FA-10) darf jederzeit geändert werden, auch unter die Belegung.
 
 ### FA-03 Module verwalten
 - Felder nach Vorlage: Kennnummer, Titel, Credits, Workload, Kontaktzeit, Dauer,
@@ -79,13 +81,18 @@ inklusive Word-Export mit Modulliste und Studienverlaufsplan.
   verschoben und zurück in die Liste gezogen, um die Zuordnung zu entfernen.
 - Die Liste zeigt nur Module, die im Handbuch noch nicht zugeordnet sind, und
   ist durchsuchbar.
-- Je Semester sind höchstens N Module erlaubt (N je Handbuch einstellbar, beim
-  Anlegen optional, Standard 6). Beim Überschreiten wird das Ablegen abgelehnt und der
-  Grund angezeigt.
+- Je Semester sind höchstens N anrechenbare Credits erlaubt (N je Handbuch einstellbar, beim
+  Anlegen optional, Standard 30). Die Credits bilden den Workload ab. Anrechenbar sind alle
+  Pflichtmodule plus das größte Wahlpflichtmodul des Semesters, weil ein Student je Semester
+  höchstens ein Wahlpflichtfach belegt. Beispiel: 3 Pflicht- und 3 Wahlpflichtmodule mit je 5 CP
+  ergeben 20 anrechenbare CP.
+- Ein Semester darf beim Planen überfüllt werden, damit sich z. B. ein weiteres Wahlpflichtmodul
+  aufnehmen lässt. Das Raster zeigt je Semester die anrechenbaren Credits und N und hebt
+  überfüllte Semester hervor. Geprüft wird erst beim Veröffentlichen (FA-02).
 - Jede Änderung wird sofort über die REST-API gespeichert (FA-04).
 - Pflicht/Wahlpflicht und Studienrichtung lassen sich an der Karte im Raster ändern.
-- Die Anzahl der Semester ist je Handbuch einstellbar.
-- Anzahl der Semester und N lassen sich nicht unter die aktuelle Belegung senken (FA-02).
+- Die Anzahl der Semester und N sind je Handbuch einstellbar.
+- Die Anzahl der Semester lässt sich nicht unter die aktuelle Belegung senken (FA-02); N schon.
 - In einem veröffentlichten Handbuch werden alle Änderungen abgelehnt und der Grund
   angezeigt (FA-02).
 

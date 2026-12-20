@@ -76,7 +76,7 @@ const ModulhandbuchForm = () => (
     <TextInput source="pruefungsordnung" label="Prüfungsordnung" fullWidth />
     <DateInput source="gueltigAb" label="Gültig ab" />
     <NumberInput source="anzahlSemester" label="Anzahl der Semester" validate={[required(), minValue(1)]} />
-    <NumberInput source="maxModuleProSemester" label="Höchstens Module je Semester" validate={minValue(1)} />
+    <NumberInput source="maxCreditsProSemester" label="Max. CP je Semester" validate={minValue(1)} />
   </SimpleForm>
 )
 
